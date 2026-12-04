@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en" target-language="de" datatype="plaintext" original="EXT:mignuti_geo/Configuration/Sets/MignutiGeo/labels.xlf" product-name="mignuti_geo">
+    <header/>
+    <body>
+      <trans-unit id="label" approved="yes">
+        <source>Mignuti GEO (AI visibility)</source>
+        <target>Mignuti GEO (KI-Sichtbarkeit)</target>
+      </trans-unit>
+      <trans-unit id="categories.mignutiGeo" approved="yes">
+        <source>Mignuti GEO (AI visibility)</source>
+        <target>Mignuti GEO (KI-Sichtbarkeit)</target>
+      </trans-unit>
+      <trans-unit id="categories.mignutiGeo.crawlers" approved="yes">
+        <source>AI crawlers (robots.txt)</source>
+        <target>KI-Crawler (robots.txt)</target>
+      </trans-unit>
+      <trans-unit id="categories.mignutiGeo.llms" approved="yes">
+        <source>llms.txt and Markdown</source>
+        <target>llms.txt und Markdown</target>
+      </trans-unit>
+      <trans-unit id="categories.mignutiGeo.schema" approved="yes">
+        <source>Structured data</source>
+        <target>Strukturierte Daten</target>
+      </trans-unit>
+      <trans-unit id="categories.mignutiGeo.organization" approved="yes">
+        <source>Organization</source>
+        <target>Organisation</target>
+      </trans-unit>
+      <trans-unit id="categories.mignutiGeo.stats" approved="yes">
+        <source>Statistics</source>
+        <target>Statistik</target>
+      </trans-unit>
+      <trans-unit id="categories.mignutiGeo.check" approved="yes">
+        <source>Traffic light</source>
+        <target>Ampel</target>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.crawlersTraining" approved="yes">
+        <source>AI training crawlers</source>
+        <target>KI-Trainings-Crawler</target>
+      </trans-unit>
+      <trans-unit id="settings.description.mignutiGeo.crawlersTraining" approved="yes">
+        <source>GPTBot, ClaudeBot, Google-Extended, CCBot and others collect content to train AI models. Blocking them does not affect normal search or AI search.</source>
+        <target>GPTBot, ClaudeBot, Google-Extended, CCBot u. a. sammeln Inhalte, um KI-Modelle zu trainieren. Eine Sperre wirkt sich weder auf die normale Suche noch auf die KI-Suche aus.</target>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.crawlersTraining.enum.allow" approved="yes">
+        <source>Allow</source>
+        <target>Erlauben</target>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.crawlersTraining.enum.block" approved="yes">
+        <source>Block</source>
+        <target>Sperren</target>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.crawlersSearch" approved="yes">
+        <source>AI search crawlers</source>
+        <target>KI-Such-Crawler</target>
+      </trans-unit>
+      <trans-unit id="settings.description.mignutiGeo.crawlersSearch" approved="yes">
+        <source>OAI-SearchBot, Claude-SearchBot, PerplexityBot and others build the index of AI search engines. Blocked = the site cannot be cited there.</source>
+        <target>OAI-SearchBot, Claude-SearchBot, PerplexityBot u. a. bauen den Index von KI-Suchmaschinen auf. Gesperrt = die Website kann dort nicht zitiert werden.</target>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.crawlersSearch.enum.allow" approved="yes">
+        <source>Allow</source>
+        <target>Erlauben</target>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.crawlersSearch.enum.block" approved="yes">
+        <source>Block</source>
+        <target>Sperren</target>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.crawlersUser" approved="yes">
+        <source>AI fetches on request</source>
+        <target>KI-Abrufe auf Anfrage</target>
+      </trans-unit>
+      <trans-unit id="settings.description.mignutiGeo.crawlersUser" approved="yes">
+        <source>ChatGPT-User, Claude-User, Perplexity-User and others fetch a page because a person asked the assistant right now.</source>
+        <target>ChatGPT-User, Claude-User, Perplexity-User u. a. rufen eine Seite ab, weil jemand den Assistenten gerade danach gefragt hat.</target>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.crawlersUser.enum.allow" approved="yes">
+        <source>Allow</source>
+        <target>Erlauben</target>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.crawlersUser.enum.block" approved="yes">
+        <source>Block</source>
+        <target>Sperren</target>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.crawlersOverrides" approved="yes">
+        <source>Rules for single crawlers</source>
+        <target>Regeln für einzelne Crawler</target>
+      </trans-unit>
+      <trans-unit id="settings.description.mignutiGeo.crawlersOverrides" approved="yes">
+        <source>Optional, e.g. "GPTBot:block, PerplexityBot:allow". Tokens as in the list of the module "AI visibility" → Crawlers.</source>
+        <target>Optional, z. B. „GPTBot:block, PerplexityBot:allow“. Namen wie in der Liste im Modul „KI-Sichtbarkeit“ → Crawler.</target>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.llmsEnabled" approved="yes">
+        <source>Provide llms.txt</source>
+        <target>llms.txt bereitstellen</target>
+      </trans-unit>
+      <trans-unit id="settings.description.mignutiGeo.llmsEnabled" approved="yes">
+        <source>Short table of contents for AI agents at /llms.txt (per language base). A proposed standard, read mainly by AI tools; no shortcut to more visibility.</source>
+        <target>Kurzes Inhaltsverzeichnis für KI-Agenten unter /llms.txt (je Sprach-Basis). Vorgeschlagener Standard, vor allem von KI-Werkzeugen gelesen; keine Abkürzung zu mehr Sichtbarkeit.</target>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.llmsFullEnabled" approved="yes">
+        <source>Provide llms-full.txt</source>
+        <target>llms-full.txt bereitstellen</target>
+      </trans-unit>
+      <trans-unit id="settings.description.mignutiGeo.llmsFullEnabled" approved="yes">
+        <source>All listed pages as text in one file (/llms-full.txt), from the content elements, at most 2 MB.</source>
+        <target>Alle aufgeführten Seiten als Text in einer Datei (/llms-full.txt), aus den Inhaltselementen, höchstens 2 MB.</target>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.llmsSummary" approved="yes">
+        <source>Summary</source>
+        <target>Kurzbeschreibung</target>
+      </trans-unit>
+      <trans-unit id="settings.description.mignutiGeo.llmsSummary" approved="yes">
+        <source>One sentence about the site. Empty = description of the start page.</source>
+        <target>Ein Satz über die Website. Leer = Beschreibung der Startseite.</target>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.llmsDetails" approved="yes">
+        <source>Important facts</source>
+        <target>Wichtige Fakten</target>
+      </trans-unit>
+      <trans-unit id="settings.description.mignutiGeo.llmsDetails" approved="yes">
+        <source>Optional: facts for AI agents, e.g. service area, opening hours, how to get in touch.</source>
+        <target>Optional: Fakten für KI-Agenten, z. B. Einzugsgebiet, Öffnungszeiten, Kontaktweg.</target>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.llmsMaxPages" approved="yes">
+        <source>Maximum number of pages</source>
+        <target>Höchstzahl Seiten</target>
+      </trans-unit>
+      <trans-unit id="settings.description.mignutiGeo.llmsMaxPages" approved="yes">
+        <source>Pages listed in llms.txt and llms-full.txt.</source>
+        <target>In llms.txt und llms-full.txt aufgeführte Seiten.</target>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.markdownEnabled" approved="yes">
+        <source>Markdown versions</source>
+        <target>Markdown-Fassungen</target>
+      </trans-unit>
+      <trans-unit id="settings.description.mignutiGeo.markdownEnabled" approved="yes">
+        <source>Every listed page also as plain text: add .md to the address (start page: /index.md). Marked noindex, canonical link to the page.</source>
+        <target>Jede aufgeführte Seite auch als reiner Text: .md an die Adresse anhängen (Startseite: /index.md). Als noindex markiert, mit Canonical-Link auf die Seite.</target>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.schemaEnabled" approved="yes">
+        <source>Output structured data</source>
+        <target>Strukturierte Daten ausgeben</target>
+      </trans-unit>
+      <trans-unit id="settings.description.mignutiGeo.schemaEnabled" approved="yes">
+        <source>JSON-LD for types the page does not have yet: Organization and WebSite on the start page, Article for pages marked as article, breadcrumbs, FAQ.</source>
+        <target>JSON-LD für Typen, die die Seite noch nicht hat: Organization und WebSite auf der Startseite, Article für als Artikel markierte Seiten, Brotkrumen, FAQ.</target>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.schemaFaq" approved="yes">
+        <source>FAQ from question headings</source>
+        <target>FAQ aus Fragen-Überschriften</target>
+      </trans-unit>
+      <trans-unit id="settings.description.mignutiGeo.schemaFaq" approved="yes">
+        <source>Headings ending with a question mark and the text below become FAQPage data (from two questions per page).</source>
+        <target>Überschriften mit Fragezeichen und der Text darunter werden zu FAQPage-Daten (ab zwei Fragen je Seite).</target>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.schemaBreadcrumb" approved="yes">
+        <source>Breadcrumbs</source>
+        <target>Brotkrumen</target>
+      </trans-unit>
+      <trans-unit id="settings.description.mignutiGeo.schemaBreadcrumb" approved="yes">
+        <source>BreadcrumbList from the page tree.</source>
+        <target>BreadcrumbList aus dem Seitenbaum.</target>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.orgType" approved="yes">
+        <source>Type</source>
+        <target>Art</target>
+      </trans-unit>
+      <trans-unit id="settings.description.mignutiGeo.orgType" approved="yes">
+        <source>schema.org type of the provider.</source>
+        <target>schema.org-Typ des Anbieters.</target>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.orgName" approved="yes">
+        <source>Name</source>
+        <target>Name</target>
+      </trans-unit>
+      <trans-unit id="settings.description.mignutiGeo.orgName" approved="yes">
+        <source>Empty = website title.</source>
+        <target>Leer = Titel der Website.</target>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.orgDescription" approved="yes">
+        <source>Description</source>
+        <target>Beschreibung</target>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.orgLogo" approved="yes">
+        <source>Logo URL</source>
+        <target>Logo-Adresse</target>
+      </trans-unit>
+      <trans-unit id="settings.description.mignutiGeo.orgLogo" approved="yes">
+        <source>Absolute URL of the logo.</source>
+        <target>Absolute Adresse des Logos.</target>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.orgEmail" approved="yes">
+        <source>Email</source>
+        <target>E-Mail</target>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.orgPhone" approved="yes">
+        <source>Phone</source>
+        <target>Telefon</target>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.orgStreet" approved="yes">
+        <source>Street</source>
+        <target>Straße</target>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.orgZip" approved="yes">
+        <source>Postal code</source>
+        <target>PLZ</target>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.orgCity" approved="yes">
+        <source>City</source>
+        <target>Ort</target>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.orgRegion" approved="yes">
+        <source>Region</source>
+        <target>Bundesland</target>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.orgCountry" approved="yes">
+        <source>Country</source>
+        <target>Land</target>
+      </trans-unit>
+      <trans-unit id="settings.description.mignutiGeo.orgCountry" approved="yes">
+        <source>e.g. DE</source>
+        <target>z. B. DE</target>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.orgSameAs" approved="yes">
+        <source>Profiles (sameAs)</source>
+        <target>Profile (sameAs)</target>
+      </trans-unit>
+      <trans-unit id="settings.description.mignutiGeo.orgSameAs" approved="yes">
+        <source>One address per line, e.g. LinkedIn, Wikipedia, business directories.</source>
+        <target>Eine Adresse pro Zeile, z. B. LinkedIn, Wikipedia, Branchenverzeichnisse.</target>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.statsEnabled" approved="yes">
+        <source>Count AI visits</source>
+        <target>KI-Besuche zählen</target>
+      </trans-unit>
+      <trans-unit id="settings.description.mignutiGeo.statsEnabled" approved="yes">
+        <source>Daily totals per AI crawler or AI assistant and page. No IP address, no cookie, no personal data.</source>
+        <target>Tagessummen je KI-Crawler oder KI-Assistent und Seite. Keine IP-Adresse, kein Cookie, keine personenbezogenen Daten.</target>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.statsRetentionDays" approved="yes">
+        <source>Keep totals (days)</source>
+        <target>Summen aufbewahren (Tage)</target>
+      </trans-unit>
+      <trans-unit id="settings.description.mignutiGeo.statsRetentionDays" approved="yes">
+        <source>Minimum 30.</source>
+        <target>Mindestens 30.</target>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.contentSelector" approved="yes">
+        <source>Content area</source>
+        <target>Inhaltsbereich</target>
+      </trans-unit>
+      <trans-unit id="settings.description.mignutiGeo.contentSelector" approved="yes">
+        <source>Element with the page content: tag, #id or .class (several separated by commas). Header, navigation and footer do not count.</source>
+        <target>Element mit dem Seiteninhalt: Tag, #id oder .klasse (mehrere mit Komma). Kopf, Navigation und Fußzeile zählen nicht.</target>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.skipClasses" approved="yes">
+        <source>Ignore elements with these classes</source>
+        <target>Elemente mit diesen Klassen ignorieren</target>
+      </trans-unit>
+      <trans-unit id="settings.description.mignutiGeo.skipClasses" approved="yes">
+        <source>Comma-separated, in addition to the consent placeholders of the Mignuti family.</source>
+        <target>Durch Komma getrennt, zusätzlich zu den Consent-Platzhaltern der Mignuti-Familie.</target>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.doktypes" approved="yes">
+        <source>Page types</source>
+        <target>Seitentypen</target>
+      </trans-unit>
+      <trans-unit id="settings.description.mignutiGeo.doktypes" approved="yes">
+        <source>doktype values that are checked and listed (comma-separated).</source>
+        <target>Geprüfte und aufgeführte doktype-Werte (durch Komma getrennt).</target>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.minWords" approved="yes">
+        <source>Words for "enough substance"</source>
+        <target>Wörter für „genug Substanz“</target>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.leadMaxWords" approved="yes">
+        <source>Maximum words of the first paragraph</source>
+        <target>Höchstzahl Wörter im ersten Absatz</target>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.answerMaxWords" approved="yes">
+        <source>Maximum words of a direct answer</source>
+        <target>Höchstzahl Wörter einer direkten Antwort</target>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.freshMonths" approved="yes">
+        <source>Up to date for (months)</source>
+        <target>Aktuell für (Monate)</target>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.staleMonths" approved="yes">
+        <source>Outdated after (months)</source>
+        <target>Veraltet nach (Monaten)</target>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.scoreGood" approved="yes">
+        <source>Green from (points)</source>
+        <target>Grün ab (Punkte)</target>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.scoreOk" approved="yes">
+        <source>Yellow from (points)</source>
+        <target>Gelb ab (Punkte)</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

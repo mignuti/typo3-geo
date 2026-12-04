@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en" datatype="plaintext" original="EXT:mignuti_geo/Configuration/Sets/MignutiGeo/labels.xlf" product-name="mignuti_geo">
+    <header/>
+    <body>
+      <trans-unit id="label">
+        <source>Mignuti GEO (AI visibility)</source>
+      </trans-unit>
+      <trans-unit id="categories.mignutiGeo">
+        <source>Mignuti GEO (AI visibility)</source>
+      </trans-unit>
+      <trans-unit id="categories.mignutiGeo.crawlers">
+        <source>AI crawlers (robots.txt)</source>
+      </trans-unit>
+      <trans-unit id="categories.mignutiGeo.llms">
+        <source>llms.txt and Markdown</source>
+      </trans-unit>
+      <trans-unit id="categories.mignutiGeo.schema">
+        <source>Structured data</source>
+      </trans-unit>
+      <trans-unit id="categories.mignutiGeo.organization">
+        <source>Organization</source>
+      </trans-unit>
+      <trans-unit id="categories.mignutiGeo.stats">
+        <source>Statistics</source>
+      </trans-unit>
+      <trans-unit id="categories.mignutiGeo.check">
+        <source>Traffic light</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.crawlersTraining">
+        <source>AI training crawlers</source>
+      </trans-unit>
+      <trans-unit id="settings.description.mignutiGeo.crawlersTraining">
+        <source>GPTBot, ClaudeBot, Google-Extended, CCBot and others collect content to train AI models. Blocking them does not affect normal search or AI search.</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.crawlersTraining.enum.allow">
+        <source>Allow</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.crawlersTraining.enum.block">
+        <source>Block</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.crawlersSearch">
+        <source>AI search crawlers</source>
+      </trans-unit>
+      <trans-unit id="settings.description.mignutiGeo.crawlersSearch">
+        <source>OAI-SearchBot, Claude-SearchBot, PerplexityBot and others build the index of AI search engines. Blocked = the site cannot be cited there.</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.crawlersSearch.enum.allow">
+        <source>Allow</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.crawlersSearch.enum.block">
+        <source>Block</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.crawlersUser">
+        <source>AI fetches on request</source>
+      </trans-unit>
+      <trans-unit id="settings.description.mignutiGeo.crawlersUser">
+        <source>ChatGPT-User, Claude-User, Perplexity-User and others fetch a page because a person asked the assistant right now.</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.crawlersUser.enum.allow">
+        <source>Allow</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.crawlersUser.enum.block">
+        <source>Block</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.crawlersOverrides">
+        <source>Rules for single crawlers</source>
+      </trans-unit>
+      <trans-unit id="settings.description.mignutiGeo.crawlersOverrides">
+        <source>Optional, e.g. "GPTBot:block, PerplexityBot:allow". Tokens as in the list of the module "AI visibility" → Crawlers.</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.llmsEnabled">
+        <source>Provide llms.txt</source>
+      </trans-unit>
+      <trans-unit id="settings.description.mignutiGeo.llmsEnabled">
+        <source>Short table of contents for AI agents at /llms.txt (per language base). A proposed standard, read mainly by AI tools; no shortcut to more visibility.</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.llmsFullEnabled">
+        <source>Provide llms-full.txt</source>
+      </trans-unit>
+      <trans-unit id="settings.description.mignutiGeo.llmsFullEnabled">
+        <source>All listed pages as text in one file (/llms-full.txt), from the content elements, at most 2 MB.</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.llmsSummary">
+        <source>Summary</source>
+      </trans-unit>
+      <trans-unit id="settings.description.mignutiGeo.llmsSummary">
+        <source>One sentence about the site. Empty = description of the start page.</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.llmsDetails">
+        <source>Important facts</source>
+      </trans-unit>
+      <trans-unit id="settings.description.mignutiGeo.llmsDetails">
+        <source>Optional: facts for AI agents, e.g. service area, opening hours, how to get in touch.</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.llmsMaxPages">
+        <source>Maximum number of pages</source>
+      </trans-unit>
+      <trans-unit id="settings.description.mignutiGeo.llmsMaxPages">
+        <source>Pages listed in llms.txt and llms-full.txt.</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.markdownEnabled">
+        <source>Markdown versions</source>
+      </trans-unit>
+      <trans-unit id="settings.description.mignutiGeo.markdownEnabled">
+        <source>Every listed page also as plain text: add .md to the address (start page: /index.md). Marked noindex, canonical link to the page.</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.schemaEnabled">
+        <source>Output structured data</source>
+      </trans-unit>
+      <trans-unit id="settings.description.mignutiGeo.schemaEnabled">
+        <source>JSON-LD for types the page does not have yet: Organization and WebSite on the start page, Article for pages marked as article, breadcrumbs, FAQ.</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.schemaFaq">
+        <source>FAQ from question headings</source>
+      </trans-unit>
+      <trans-unit id="settings.description.mignutiGeo.schemaFaq">
+        <source>Headings ending with a question mark and the text below become FAQPage data (from two questions per page).</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.schemaBreadcrumb">
+        <source>Breadcrumbs</source>
+      </trans-unit>
+      <trans-unit id="settings.description.mignutiGeo.schemaBreadcrumb">
+        <source>BreadcrumbList from the page tree.</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.orgType">
+        <source>Type</source>
+      </trans-unit>
+      <trans-unit id="settings.description.mignutiGeo.orgType">
+        <source>schema.org type of the provider.</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.orgName">
+        <source>Name</source>
+      </trans-unit>
+      <trans-unit id="settings.description.mignutiGeo.orgName">
+        <source>Empty = website title.</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.orgDescription">
+        <source>Description</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.orgLogo">
+        <source>Logo URL</source>
+      </trans-unit>
+      <trans-unit id="settings.description.mignutiGeo.orgLogo">
+        <source>Absolute URL of the logo.</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.orgEmail">
+        <source>Email</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.orgPhone">
+        <source>Phone</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.orgStreet">
+        <source>Street</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.orgZip">
+        <source>Postal code</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.orgCity">
+        <source>City</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.orgRegion">
+        <source>Region</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.orgCountry">
+        <source>Country</source>
+      </trans-unit>
+      <trans-unit id="settings.description.mignutiGeo.orgCountry">
+        <source>e.g. DE</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.orgSameAs">
+        <source>Profiles (sameAs)</source>
+      </trans-unit>
+      <trans-unit id="settings.description.mignutiGeo.orgSameAs">
+        <source>One address per line, e.g. LinkedIn, Wikipedia, business directories.</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.statsEnabled">
+        <source>Count AI visits</source>
+      </trans-unit>
+      <trans-unit id="settings.description.mignutiGeo.statsEnabled">
+        <source>Daily totals per AI crawler or AI assistant and page. No IP address, no cookie, no personal data.</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.statsRetentionDays">
+        <source>Keep totals (days)</source>
+      </trans-unit>
+      <trans-unit id="settings.description.mignutiGeo.statsRetentionDays">
+        <source>Minimum 30.</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.contentSelector">
+        <source>Content area</source>
+      </trans-unit>
+      <trans-unit id="settings.description.mignutiGeo.contentSelector">
+        <source>Element with the page content: tag, #id or .class (several separated by commas). Header, navigation and footer do not count.</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.skipClasses">
+        <source>Ignore elements with these classes</source>
+      </trans-unit>
+      <trans-unit id="settings.description.mignutiGeo.skipClasses">
+        <source>Comma-separated, in addition to the consent placeholders of the Mignuti family.</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.doktypes">
+        <source>Page types</source>
+      </trans-unit>
+      <trans-unit id="settings.description.mignutiGeo.doktypes">
+        <source>doktype values that are checked and listed (comma-separated).</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.minWords">
+        <source>Words for "enough substance"</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.leadMaxWords">
+        <source>Maximum words of the first paragraph</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.answerMaxWords">
+        <source>Maximum words of a direct answer</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.freshMonths">
+        <source>Up to date for (months)</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.staleMonths">
+        <source>Outdated after (months)</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.scoreGood">
+        <source>Green from (points)</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiGeo.scoreOk">
+        <source>Yellow from (points)</source>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

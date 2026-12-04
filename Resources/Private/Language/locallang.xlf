@@ -1,0 +1,674 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en" datatype="plaintext" original="EXT:mignuti_geo/Resources/Private/Language/locallang.xlf" product-name="mignuti_geo">
+    <header/>
+    <body>
+      <trans-unit id="status.good" xml:space="preserve">
+        <source>Good</source>
+      </trans-unit>
+      <trans-unit id="status.ok" xml:space="preserve">
+        <source>Can be improved</source>
+      </trans-unit>
+      <trans-unit id="status.bad" xml:space="preserve">
+        <source>Problems</source>
+      </trans-unit>
+      <trans-unit id="status.none" xml:space="preserve">
+        <source>Not checked yet</source>
+      </trans-unit>
+      <trans-unit id="status.skip" xml:space="preserve">
+        <source>Not rated</source>
+      </trans-unit>
+      <trans-unit id="status.checking" xml:space="preserve">
+        <source>Checking …</source>
+      </trans-unit>
+      <trans-unit id="status.error" xml:space="preserve">
+        <source>The check could not run. Please try again.</source>
+      </trans-unit>
+      <trans-unit id="ui.refresh" xml:space="preserve">
+        <source>Check again</source>
+      </trans-unit>
+      <trans-unit id="ui.score" xml:space="preserve">
+        <source>Score: %s/100</source>
+      </trans-unit>
+      <trans-unit id="ui.words" xml:space="preserve">
+        <source>%s words</source>
+      </trans-unit>
+      <trans-unit id="ui.region" xml:space="preserve">
+        <source>AI visibility (GEO check)</source>
+      </trans-unit>
+      <trans-unit id="ui.unsaved" xml:space="preserve">
+        <source>Save the page once, then it can be checked.</source>
+      </trans-unit>
+      <trans-unit id="ui.showGood" xml:space="preserve">
+        <source>Show %s passed checks</source>
+      </trans-unit>
+      <trans-unit id="ui.intro" xml:space="preserve">
+        <source>Shows what helps AI search engines and assistants (ChatGPT, Perplexity, Google AI Overviews, Claude) to find, understand and quote this page. These are signs that make a page easier to quote – nobody can promise that an assistant will quote it.</source>
+      </trans-unit>
+      <trans-unit id="ui.markdown" xml:space="preserve">
+        <source>Open the Markdown version (what AI agents read)</source>
+      </trans-unit>
+      <trans-unit id="icon.good" xml:space="preserve">
+        <source>Good</source>
+      </trans-unit>
+      <trans-unit id="icon.ok" xml:space="preserve">
+        <source>Improvement</source>
+      </trans-unit>
+      <trans-unit id="icon.bad" xml:space="preserve">
+        <source>Problem</source>
+      </trans-unit>
+      <trans-unit id="icon.info" xml:space="preserve">
+        <source>Note</source>
+      </trans-unit>
+      <trans-unit id="summary" xml:space="preserve">
+        <source>%s problems, %s improvements</source>
+      </trans-unit>
+      <trans-unit id="error.not_found" xml:space="preserve">
+        <source>The page was not found.</source>
+      </trans-unit>
+      <trans-unit id="error.no_site" xml:space="preserve">
+        <source>The page does not belong to a site.</source>
+      </trans-unit>
+      <trans-unit id="error.token" xml:space="preserve">
+        <source>The session has expired. Please reload the page.</source>
+      </trans-unit>
+      <trans-unit id="error.access" xml:space="preserve">
+        <source>You may not see this page.</source>
+      </trans-unit>
+      <trans-unit id="note.skip.doktype" xml:space="preserve">
+        <source>This page type is not rated (only normal pages).</source>
+      </trans-unit>
+      <trans-unit id="note.records" xml:space="preserve">
+        <source>The page could not be fetched (%s). The check used the content elements only; structured data and the page template were not seen.</source>
+      </trans-unit>
+      <trans-unit id="note.scope" xml:space="preserve">
+        <source>The content area "%s" was not found, so the whole page without header, navigation and footer was checked.</source>
+      </trans-unit>
+      <trans-unit id="note.blocked" xml:space="preserve">
+        <source>Blocked AI search crawlers: %s</source>
+      </trans-unit>
+      <trans-unit id="group.access" xml:space="preserve">
+        <source>Access</source>
+      </trans-unit>
+      <trans-unit id="group.answers" xml:space="preserve">
+        <source>Answers</source>
+      </trans-unit>
+      <trans-unit id="group.content" xml:space="preserve">
+        <source>Content</source>
+      </trans-unit>
+      <trans-unit id="group.trust" xml:space="preserve">
+        <source>Trust</source>
+      </trans-unit>
+      <trans-unit id="check.indexable" xml:space="preserve">
+        <source>Indexable</source>
+      </trans-unit>
+      <trans-unit id="check.indexable.good" xml:space="preserve">
+        <source>The page may appear in search engines, so AI search can find it.</source>
+      </trans-unit>
+      <trans-unit id="check.indexable.bad" xml:space="preserve">
+        <source>The page is set to noindex. AI search engines that build on search indexes will not show it.</source>
+      </trans-unit>
+      <trans-unit id="check.crawlers" xml:space="preserve">
+        <source>AI search crawlers</source>
+      </trans-unit>
+      <trans-unit id="check.crawlers.good" xml:space="preserve">
+        <source>AI search crawlers may read the site.</source>
+      </trans-unit>
+      <trans-unit id="check.crawlers.bad" xml:space="preserve">
+        <source>All AI search crawlers are blocked in robots.txt. AI search cannot cite this page.</source>
+      </trans-unit>
+      <trans-unit id="check.crawlers.ok" xml:space="preserve">
+        <source>%s AI search crawlers are blocked in robots.txt. These assistants cannot cite the page.</source>
+      </trans-unit>
+      <trans-unit id="check.crawlers.ok.one" xml:space="preserve">
+        <source>%s AI search crawler is blocked in robots.txt. That assistant cannot cite the page.</source>
+      </trans-unit>
+      <trans-unit id="check.schema" xml:space="preserve">
+        <source>Structured data</source>
+      </trans-unit>
+      <trans-unit id="check.schema.good" xml:space="preserve">
+        <source>Structured data present (%s).</source>
+      </trans-unit>
+      <trans-unit id="check.schema.missing" xml:space="preserve">
+        <source>Structured data missing for this page: %s. Mark the page as article in the tab "AI visibility" or switch on structured data in the site settings.</source>
+      </trans-unit>
+      <trans-unit id="check.schema.none" xml:space="preserve">
+        <source>No structured data found. Switch on structured data of Mignuti GEO in the site settings.</source>
+      </trans-unit>
+      <trans-unit id="check.lead" xml:space="preserve">
+        <source>Summary at the start</source>
+      </trans-unit>
+      <trans-unit id="check.lead.empty" xml:space="preserve">
+        <source>The page has no text yet.</source>
+      </trans-unit>
+      <trans-unit id="check.lead.good" xml:space="preserve">
+        <source>The first paragraph sums up the page in %s words. Assistants like to quote such a paragraph.</source>
+      </trans-unit>
+      <trans-unit id="check.lead.good.one" xml:space="preserve">
+        <source>The first paragraph sums up the page in %s word.</source>
+      </trans-unit>
+      <trans-unit id="check.lead.long" xml:space="preserve">
+        <source>The first paragraph has %1$s words. Keep the key statement short (up to %2$s words) and put details after it.</source>
+      </trans-unit>
+      <trans-unit id="check.lead.short" xml:space="preserve">
+        <source>Start with a short paragraph (up to %s words) that answers the main question of the page.</source>
+      </trans-unit>
+      <trans-unit id="check.question_headings" xml:space="preserve">
+        <source>Question headings</source>
+      </trans-unit>
+      <trans-unit id="check.question_headings.good" xml:space="preserve">
+        <source>%s subheadings are phrased as questions people ask. That makes it easy to match the page to questions.</source>
+      </trans-unit>
+      <trans-unit id="check.question_headings.good.one" xml:space="preserve">
+        <source>%s subheading is phrased as a question people ask.</source>
+      </trans-unit>
+      <trans-unit id="check.question_headings.bad" xml:space="preserve">
+        <source>Long text without subheadings. Structure it with subheadings, ideally phrased as questions.</source>
+      </trans-unit>
+      <trans-unit id="check.question_headings.some" xml:space="preserve">
+        <source>Phrase some subheadings as questions your readers ask, for example "How long does the course take?".</source>
+      </trans-unit>
+      <trans-unit id="check.question_headings.short" xml:space="preserve">
+        <source>Short page: question headings become useful once the text grows.</source>
+      </trans-unit>
+      <trans-unit id="check.direct_answers" xml:space="preserve">
+        <source>Direct answers</source>
+      </trans-unit>
+      <trans-unit id="check.direct_answers.info" xml:space="preserve">
+        <source>Applies to question headings.</source>
+      </trans-unit>
+      <trans-unit id="check.direct_answers.good" xml:space="preserve">
+        <source>%1$s of %2$s questions are answered directly in the first paragraph below the heading.</source>
+      </trans-unit>
+      <trans-unit id="check.direct_answers.ok" xml:space="preserve">
+        <source>Only %1$s of %2$s questions get a short answer (up to %3$s words) right below the heading. Answer first, then explain.</source>
+      </trans-unit>
+      <trans-unit id="check.length" xml:space="preserve">
+        <source>Substance</source>
+      </trans-unit>
+      <trans-unit id="check.length.good" xml:space="preserve">
+        <source>%s words: enough substance to quote.</source>
+      </trans-unit>
+      <trans-unit id="check.length.good.one" xml:space="preserve">
+        <source>%s word.</source>
+      </trans-unit>
+      <trans-unit id="check.length.ok" xml:space="preserve">
+        <source>%1$s words. Pages with at least %2$s words give assistants more to work with.</source>
+      </trans-unit>
+      <trans-unit id="check.length.bad" xml:space="preserve">
+        <source>Only %s words. There is hardly anything an assistant could quote.</source>
+      </trans-unit>
+      <trans-unit id="check.length.bad.one" xml:space="preserve">
+        <source>Only %s word. There is hardly anything an assistant could quote.</source>
+      </trans-unit>
+      <trans-unit id="check.structure" xml:space="preserve">
+        <source>Lists and tables</source>
+      </trans-unit>
+      <trans-unit id="check.structure.info" xml:space="preserve">
+        <source>Short page: lists or tables are optional.</source>
+      </trans-unit>
+      <trans-unit id="check.structure.good" xml:space="preserve">
+        <source>The page uses lists or tables. Assistants extract such information easily.</source>
+      </trans-unit>
+      <trans-unit id="check.structure.ok" xml:space="preserve">
+        <source>Put steps, dates or comparisons into lists or tables. They are easy to extract.</source>
+      </trans-unit>
+      <trans-unit id="check.paragraphs" xml:space="preserve">
+        <source>Paragraph length</source>
+      </trans-unit>
+      <trans-unit id="check.paragraphs.info" xml:space="preserve">
+        <source>No paragraphs found.</source>
+      </trans-unit>
+      <trans-unit id="check.paragraphs.good" xml:space="preserve">
+        <source>Paragraphs have %s words on average: easy to quote.</source>
+      </trans-unit>
+      <trans-unit id="check.paragraphs.ok" xml:space="preserve">
+        <source>Paragraphs have %1$s words on average (longest: %2$s). Split long paragraphs so each makes one point.</source>
+      </trans-unit>
+      <trans-unit id="check.facts" xml:space="preserve">
+        <source>Facts and figures</source>
+      </trans-unit>
+      <trans-unit id="check.facts.info" xml:space="preserve">
+        <source>Short page: no check for facts and figures.</source>
+      </trans-unit>
+      <trans-unit id="check.facts.good" xml:space="preserve">
+        <source>%s concrete figures (numbers, prices, dates). Specific facts are quoted more often.</source>
+      </trans-unit>
+      <trans-unit id="check.facts.good.one" xml:space="preserve">
+        <source>%s concrete figure (number, price, date).</source>
+      </trans-unit>
+      <trans-unit id="check.facts.ok" xml:space="preserve">
+        <source>%1$s figures found. Add concrete numbers, dates, prices or measurements (about %2$s for this length).</source>
+      </trans-unit>
+      <trans-unit id="check.facts.bad" xml:space="preserve">
+        <source>No concrete figures. Add numbers, dates, prices or measurements where they fit.</source>
+      </trans-unit>
+      <trans-unit id="check.sources" xml:space="preserve">
+        <source>Sources</source>
+      </trans-unit>
+      <trans-unit id="check.sources.good" xml:space="preserve">
+        <source>The page cites sources (external links: %1$s, quotes: %2$s). That builds trust.</source>
+      </trans-unit>
+      <trans-unit id="check.sources.ok" xml:space="preserve">
+        <source>No sources yet. Link to studies, standards or official pages where you make claims.</source>
+      </trans-unit>
+      <trans-unit id="check.freshness" xml:space="preserve">
+        <source>Up to date</source>
+      </trans-unit>
+      <trans-unit id="check.freshness.info" xml:space="preserve">
+        <source>No date available.</source>
+      </trans-unit>
+      <trans-unit id="check.freshness.now" xml:space="preserve">
+        <source>Updated this month.</source>
+      </trans-unit>
+      <trans-unit id="check.freshness.good" xml:space="preserve">
+        <source>Updated %s months ago.</source>
+      </trans-unit>
+      <trans-unit id="check.freshness.good.one" xml:space="preserve">
+        <source>Updated %s month ago.</source>
+      </trans-unit>
+      <trans-unit id="check.freshness.ok" xml:space="preserve">
+        <source>Last updated %s months ago. Check whether everything is still correct and update the page (field "Last updated" in the tab Metadata).</source>
+      </trans-unit>
+      <trans-unit id="check.freshness.bad" xml:space="preserve">
+        <source>Last updated %s months ago. Outdated pages are cited less often.</source>
+      </trans-unit>
+      <trans-unit id="check.author" xml:space="preserve">
+        <source>Author</source>
+      </trans-unit>
+      <trans-unit id="check.author.good" xml:space="preserve">
+        <source>The author is named.</source>
+      </trans-unit>
+      <trans-unit id="check.author.ok" xml:space="preserve">
+        <source>No author name. Enter it in the page properties (tab Metadata, field "Author"); articles by a named, knowledgeable author earn more trust.</source>
+      </trans-unit>
+      <trans-unit id="box.failed" xml:space="preserve">
+        <source>The check could not run. Open the page properties to check again.</source>
+      </trans-unit>
+      <trans-unit id="box.first" xml:space="preserve">
+        <source>AI visibility: being checked for the first time …</source>
+      </trans-unit>
+      <trans-unit id="box.title" xml:space="preserve">
+        <source>AI visibility: %s · %s points</source>
+      </trans-unit>
+      <trans-unit id="box.updating" xml:space="preserve">
+        <source>Content changed – checking again …</source>
+      </trans-unit>
+      <trans-unit id="box.analyzed" xml:space="preserve">
+        <source>checked %s</source>
+      </trans-unit>
+      <trans-unit id="box.more" xml:space="preserve">
+        <source>%s more in the page properties</source>
+      </trans-unit>
+      <trans-unit id="box.edit" xml:space="preserve">
+        <source>GEO details</source>
+      </trans-unit>
+      <trans-unit id="box.overview" xml:space="preserve">
+        <source>All pages</source>
+      </trans-unit>
+      <trans-unit id="module.title" xml:space="preserve">
+        <source>AI visibility</source>
+      </trans-unit>
+      <trans-unit id="module.intro" xml:space="preserve">
+        <source>How AI search engines and assistants can reach, read and quote this site: crawler rules, llms.txt, Markdown versions, structured data, visits of AI crawlers and the GEO traffic light of every page.</source>
+      </trans-unit>
+      <trans-unit id="module.selectPage" xml:space="preserve">
+        <source>Select a page in the page tree.</source>
+      </trans-unit>
+      <trans-unit id="module.noSite" xml:space="preserve">
+        <source>This page does not belong to a site or you may not see it.</source>
+      </trans-unit>
+      <trans-unit id="tab.overview" xml:space="preserve">
+        <source>Overview</source>
+      </trans-unit>
+      <trans-unit id="tab.pages" xml:space="preserve">
+        <source>Pages</source>
+      </trans-unit>
+      <trans-unit id="tab.crawlers" xml:space="preserve">
+        <source>Crawlers</source>
+      </trans-unit>
+      <trans-unit id="module.status" xml:space="preserve">
+        <source>Status</source>
+      </trans-unit>
+      <trans-unit id="module.all" xml:space="preserve">
+        <source>All</source>
+      </trans-unit>
+      <trans-unit id="module.search" xml:space="preserve">
+        <source>Search</source>
+      </trans-unit>
+      <trans-unit id="module.apply" xml:space="preserve">
+        <source>Filter</source>
+      </trans-unit>
+      <trans-unit id="module.reset" xml:space="preserve">
+        <source>Reset</source>
+      </trans-unit>
+      <trans-unit id="module.analyzeStale" xml:space="preserve">
+        <source>Check new and changed pages (%s)</source>
+      </trans-unit>
+      <trans-unit id="module.analyzeAll" xml:space="preserve">
+        <source>Check all pages again</source>
+      </trans-unit>
+      <trans-unit id="module.export" xml:space="preserve">
+        <source>CSV export</source>
+      </trans-unit>
+      <trans-unit id="module.page" xml:space="preserve">
+        <source>Page</source>
+      </trans-unit>
+      <trans-unit id="module.score" xml:space="preserve">
+        <source>Points</source>
+      </trans-unit>
+      <trans-unit id="module.issues" xml:space="preserve">
+        <source>Open points</source>
+      </trans-unit>
+      <trans-unit id="module.analyzed" xml:space="preserve">
+        <source>Checked</source>
+      </trans-unit>
+      <trans-unit id="module.stale" xml:space="preserve">
+        <source>changed since</source>
+      </trans-unit>
+      <trans-unit id="module.edit" xml:space="preserve">
+        <source>Edit</source>
+      </trans-unit>
+      <trans-unit id="module.empty" xml:space="preserve">
+        <source>No pages found.</source>
+      </trans-unit>
+      <trans-unit id="module.hidden" xml:space="preserve">
+        <source>hidden</source>
+      </trans-unit>
+      <trans-unit id="module.noindex" xml:space="preserve">
+        <source>noindex</source>
+      </trans-unit>
+      <trans-unit id="module.excluded" xml:space="preserve">
+        <source>left out for AI</source>
+      </trans-unit>
+      <trans-unit id="module.article" xml:space="preserve">
+        <source>article</source>
+      </trans-unit>
+      <trans-unit id="module.truncated" xml:space="preserve">
+        <source>Only the first 3000 pages are shown.</source>
+      </trans-unit>
+      <trans-unit id="module.more" xml:space="preserve">
+        <source>%s more</source>
+      </trans-unit>
+      <trans-unit id="module.continue" xml:space="preserve">
+        <source>Continue (%s left)</source>
+      </trans-unit>
+      <trans-unit id="module.done" xml:space="preserve">
+        <source>%s pages checked.</source>
+      </trans-unit>
+      <trans-unit id="module.words" xml:space="preserve">
+        <source>Words</source>
+      </trans-unit>
+      <trans-unit id="module.visits" xml:space="preserve">
+        <source>AI crawler visits (30 days)</source>
+      </trans-unit>
+      <trans-unit id="module.language" xml:space="preserve">
+        <source>Language</source>
+      </trans-unit>
+      <trans-unit id="module.pending" xml:space="preserve">
+        <source>Not checked or changed</source>
+      </trans-unit>
+      <trans-unit id="overview.access" xml:space="preserve">
+        <source>Access for AI search</source>
+      </trans-unit>
+      <trans-unit id="overview.search.good" xml:space="preserve">
+        <source>All AI search crawlers may read the site.</source>
+      </trans-unit>
+      <trans-unit id="overview.search.blocked" xml:space="preserve">
+        <source>%1$s of %2$s AI search crawlers are blocked: %3$s</source>
+      </trans-unit>
+      <trans-unit id="overview.blockedRules" xml:space="preserve">
+        <source>Crawlers blocked by Mignuti GEO: %s</source>
+      </trans-unit>
+      <trans-unit id="overview.robotsRoute" xml:space="preserve">
+        <source>robots.txt comes from the site configuration; Mignuti GEO adds its rules at the end.</source>
+      </trans-unit>
+      <trans-unit id="overview.robotsNone" xml:space="preserve">
+        <source>The site configuration has no robots.txt. Mignuti GEO answers /robots.txt only when it blocks crawlers.</source>
+      </trans-unit>
+      <trans-unit id="overview.robotsFile" xml:space="preserve">
+        <source>There is a robots.txt file in the public folder. The web server sends that file, so the rules of Mignuti GEO do not reach crawlers. Remove the file and use the site configuration (static route) instead, or copy the rules from the tab "Crawlers" into the file.</source>
+      </trans-unit>
+      <trans-unit id="overview.robotsFileMissing" xml:space="preserve">
+        <source>Not blocked there: %s.</source>
+      </trans-unit>
+      <trans-unit id="overview.robotsFileCovered" xml:space="preserve">
+        <source>There is a robots.txt file in the public folder (the web server sends it). It already blocks every crawler that Mignuti GEO would block – fine, just keep it up to date by hand when you change the rules.</source>
+      </trans-unit>
+      <trans-unit id="module.records" xml:space="preserve">
+        <source>Detail pages of records</source>
+      </trans-unit>
+      <trans-unit id="module.recordsIntro" xml:space="preserve">
+        <source>Pages that one plugin renders for many records (study programmes, news …), configured in the site settings (mignutiRecordPages). They are listed in llms.txt, and once checked their content is in llms-full.txt. Text, title and description come from the record or the plugin template – edit them there.</source>
+      </trans-unit>
+      <trans-unit id="module.recordsEmpty" xml:space="preserve">
+        <source>No detail pages match the filter.</source>
+      </trans-unit>
+      <trans-unit id="module.editRecord" xml:space="preserve">
+        <source>Edit record</source>
+      </trans-unit>
+      <trans-unit id="module.newtab" xml:space="preserve">
+        <source>opens in a new tab</source>
+      </trans-unit>
+      <trans-unit id="overview.llmsFile" xml:space="preserve">
+        <source>There is an llms.txt file in the public folder. The web server sends that file; Mignuti GEO does not replace it.</source>
+      </trans-unit>
+      <trans-unit id="overview.files" xml:space="preserve">
+        <source>Files for AI agents</source>
+      </trans-unit>
+      <trans-unit id="overview.llms" xml:space="preserve">
+        <source>llms.txt</source>
+      </trans-unit>
+      <trans-unit id="overview.llmsFull" xml:space="preserve">
+        <source>llms-full.txt</source>
+      </trans-unit>
+      <trans-unit id="overview.markdown" xml:space="preserve">
+        <source>Markdown versions (.md)</source>
+      </trans-unit>
+      <trans-unit id="overview.schema" xml:space="preserve">
+        <source>Structured data</source>
+      </trans-unit>
+      <trans-unit id="overview.stats" xml:space="preserve">
+        <source>AI visit statistics</source>
+      </trans-unit>
+      <trans-unit id="overview.on" xml:space="preserve">
+        <source>on</source>
+      </trans-unit>
+      <trans-unit id="overview.off" xml:space="preserve">
+        <source>off</source>
+      </trans-unit>
+      <trans-unit id="overview.markdownHome" xml:space="preserve">
+        <source>start page as Markdown</source>
+      </trans-unit>
+      <trans-unit id="overview.llmsHonest" xml:space="preserve">
+        <source>llms.txt is a proposed standard. So far it is read mainly by AI tools and coding assistants; large AI search engines do not rely on it. It costs nothing and does no harm, but it is no shortcut to more visibility.</source>
+      </trans-unit>
+      <trans-unit id="overview.change" xml:space="preserve">
+        <source>Change the settings in Site Management → Settings (site "%s", category Mignuti GEO; the site needs the set "Mignuti GEO"). TYPO3 12: config/sites/&lt;site&gt;/settings.yaml, key mignutiGeo.</source>
+      </trans-unit>
+      <trans-unit id="overview.visits" xml:space="preserve">
+        <source>Visits of AI crawlers (last %s days)</source>
+      </trans-unit>
+      <trans-unit id="overview.crawler" xml:space="preserve">
+        <source>Crawler</source>
+      </trans-unit>
+      <trans-unit id="overview.vendor" xml:space="preserve">
+        <source>Provider</source>
+      </trans-unit>
+      <trans-unit id="overview.purpose" xml:space="preserve">
+        <source>Purpose</source>
+      </trans-unit>
+      <trans-unit id="overview.hits" xml:space="preserve">
+        <source>Visits</source>
+      </trans-unit>
+      <trans-unit id="overview.lastSeen" xml:space="preserve">
+        <source>Last seen</source>
+      </trans-unit>
+      <trans-unit id="overview.noVisits" xml:space="preserve">
+        <source>No visits counted yet. AI crawlers often come by only every few days – check again later.</source>
+      </trans-unit>
+      <trans-unit id="overview.assistants" xml:space="preserve">
+        <source>Visitors from AI assistants</source>
+      </trans-unit>
+      <trans-unit id="overview.assistant" xml:space="preserve">
+        <source>Assistant</source>
+      </trans-unit>
+      <trans-unit id="overview.noAssistants" xml:space="preserve">
+        <source>No visitors from AI assistants counted yet.</source>
+      </trans-unit>
+      <trans-unit id="overview.topPages" xml:space="preserve">
+        <source>Pages read most often by AI crawlers</source>
+      </trans-unit>
+      <trans-unit id="overview.path" xml:space="preserve">
+        <source>Page</source>
+      </trans-unit>
+      <trans-unit id="overview.privacy" xml:space="preserve">
+        <source>Only daily totals per crawler or assistant and page are stored, for %s days: no IP address, no browser identifier, no cookie. Visitors count as "from an AI assistant" when the browser reports the assistant as referrer or the link carries utm_source. Requests answered by a cache in front of TYPO3 (reverse proxy, static file cache) are not counted.</source>
+      </trans-unit>
+      <trans-unit id="crawlers.intro" xml:space="preserve">
+        <source>robots.txt is a request, not a lock: reputable providers follow it. Allowed crawlers are not listed in robots.txt, so they keep following the existing rules of the site.</source>
+      </trans-unit>
+      <trans-unit id="crawlers.purposes" xml:space="preserve">
+        <source>Rules by purpose</source>
+      </trans-unit>
+      <trans-unit id="crawlers.rule" xml:space="preserve">
+        <source>Rule</source>
+      </trans-unit>
+      <trans-unit id="crawlers.single" xml:space="preserve">
+        <source>Single crawlers</source>
+      </trans-unit>
+      <trans-unit id="crawlers.token" xml:space="preserve">
+        <source>Crawler</source>
+      </trans-unit>
+      <trans-unit id="crawlers.product" xml:space="preserve">
+        <source>Product</source>
+      </trans-unit>
+      <trans-unit id="crawlers.honours" xml:space="preserve">
+        <source>Follows robots.txt</source>
+      </trans-unit>
+      <trans-unit id="crawlers.state" xml:space="preserve">
+        <source>State</source>
+      </trans-unit>
+      <trans-unit id="crawlers.source" xml:space="preserve">
+        <source>Why</source>
+      </trans-unit>
+      <trans-unit id="crawlers.yes" xml:space="preserve">
+        <source>yes</source>
+      </trans-unit>
+      <trans-unit id="crawlers.no" xml:space="preserve">
+        <source>not for user fetches (provider statement)</source>
+      </trans-unit>
+      <trans-unit id="crawlers.robots" xml:space="preserve">
+        <source>Added to robots.txt</source>
+      </trans-unit>
+      <trans-unit id="crawlers.nothing" xml:space="preserve">
+        <source>(nothing – no crawler is blocked)</source>
+      </trans-unit>
+      <trans-unit id="crawlers.how" xml:space="preserve">
+        <source>Change the rules in Site Management → Settings (site "%s", category Mignuti GEO → AI crawlers). TYPO3 12: settings.yaml, keys mignutiGeo.crawlersTraining / crawlersSearch / crawlersUser / crawlersOverrides.</source>
+      </trans-unit>
+      <trans-unit id="crawlers.listVersion" xml:space="preserve">
+        <source>Crawler list as of %s; it is updated with the extension.</source>
+      </trans-unit>
+      <trans-unit id="crawlers.robotsFile" xml:space="preserve">
+        <source>A robots.txt file in the public folder overrides these rules (the web server sends the file). Copy the block on the right into it.</source>
+      </trans-unit>
+      <trans-unit id="purpose.training" xml:space="preserve">
+        <source>AI training</source>
+      </trans-unit>
+      <trans-unit id="purpose.search" xml:space="preserve">
+        <source>AI search</source>
+      </trans-unit>
+      <trans-unit id="purpose.user" xml:space="preserve">
+        <source>Fetch on request</source>
+      </trans-unit>
+      <trans-unit id="purpose.training.help" xml:space="preserve">
+        <source>Collects content to train AI models. Blocking it does not affect normal search or AI search. Google-Extended also controls whether Gemini apps use the pages for answers.</source>
+      </trans-unit>
+      <trans-unit id="purpose.search.help" xml:space="preserve">
+        <source>Builds the index of AI search engines (ChatGPT search, Claude, Perplexity). Pages are cited with a link to the site.</source>
+      </trans-unit>
+      <trans-unit id="purpose.user.help" xml:space="preserve">
+        <source>Fetches a page because a person asked the assistant right now.</source>
+      </trans-unit>
+      <trans-unit id="rule.allow" xml:space="preserve">
+        <source>allowed</source>
+      </trans-unit>
+      <trans-unit id="rule.block" xml:space="preserve">
+        <source>blocked</source>
+      </trans-unit>
+      <trans-unit id="crawler.allowed" xml:space="preserve">
+        <source>allowed</source>
+      </trans-unit>
+      <trans-unit id="crawler.blocked" xml:space="preserve">
+        <source>blocked</source>
+      </trans-unit>
+      <trans-unit id="crawler.source.purpose" xml:space="preserve">
+        <source>rule for its purpose</source>
+      </trans-unit>
+      <trans-unit id="crawler.source.override" xml:space="preserve">
+        <source>single rule</source>
+      </trans-unit>
+      <trans-unit id="crawler.source.site" xml:space="preserve">
+        <source>robots.txt of the site configuration</source>
+      </trans-unit>
+      <trans-unit id="csv.uid" xml:space="preserve">
+        <source>uid</source>
+      </trans-unit>
+      <trans-unit id="csv.language" xml:space="preserve">
+        <source>Language</source>
+      </trans-unit>
+      <trans-unit id="csv.title" xml:space="preserve">
+        <source>Title</source>
+      </trans-unit>
+      <trans-unit id="csv.slug" xml:space="preserve">
+        <source>URL path</source>
+      </trans-unit>
+      <trans-unit id="csv.status" xml:space="preserve">
+        <source>Status</source>
+      </trans-unit>
+      <trans-unit id="csv.score" xml:space="preserve">
+        <source>Points</source>
+      </trans-unit>
+      <trans-unit id="csv.words" xml:space="preserve">
+        <source>Words</source>
+      </trans-unit>
+      <trans-unit id="csv.visits" xml:space="preserve">
+        <source>AI crawler visits (30 days)</source>
+      </trans-unit>
+      <trans-unit id="csv.issues" xml:space="preserve">
+        <source>Open points</source>
+      </trans-unit>
+      <trans-unit id="csv.analyzed" xml:space="preserve">
+        <source>Checked</source>
+      </trans-unit>
+      <trans-unit id="brand.summary" xml:space="preserve">
+        <source>Quick start &amp; help</source>
+      </trans-unit>
+      <trans-unit id="brand.docs" xml:space="preserve">
+        <source>Help &amp; documentation</source>
+      </trans-unit>
+      <trans-unit id="brand.support" xml:space="preserve">
+        <source>Contact support</source>
+      </trans-unit>
+      <trans-unit id="brand.newtab" xml:space="preserve">
+        <source>(opens in a new tab)</source>
+      </trans-unit>
+      <trans-unit id="brand.by" xml:space="preserve">
+        <source>a product of</source>
+      </trans-unit>
+      <trans-unit id="brand.helpcontact" xml:space="preserve">
+        <source>Help &amp; contact</source>
+      </trans-unit>
+      <trans-unit id="brand.step1" xml:space="preserve">
+        <source>Decide in the “Crawlers” tab which AI crawlers may use your content.</source>
+      </trans-unit>
+      <trans-unit id="brand.step2" xml:space="preserve">
+        <source>llms.txt and the Markdown versions are created automatically – the “Overview” tab shows their status.</source>
+      </trans-unit>
+      <trans-unit id="brand.step3" xml:space="preserve">
+        <source>Improve pages with a low score – the “AI visibility” tab in the page properties shows what is missing.</source>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

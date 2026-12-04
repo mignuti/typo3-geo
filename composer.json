@@ -1,0 +1,53 @@
+{
+  "name": "mignuti/typo3-geo",
+  "type": "typo3-cms-extension",
+  "description": "Mignuti GEO - helps AI search engines and assistants find, understand and quote your site: AI crawler rules in robots.txt (training / search / user fetch separately), llms.txt and llms-full.txt, Markdown versions of pages, structured data (Organization, WebSite, Article, BreadcrumbList, FAQPage) without duplicates, an answer-readiness traffic light for editors and privacy-friendly statistics of AI crawler and AI assistant visits (daily totals only, no IP, no cookies). Works locally, no external requests.",
+  "keywords": [
+    "TYPO3",
+    "extension",
+    "GEO",
+    "AI",
+    "llms.txt",
+    "robots.txt",
+    "GPTBot",
+    "ClaudeBot",
+    "structured data",
+    "editor"
+  ],
+  "homepage": "https://mignuti.com/plugins/geo/",
+  "license": "GPL-2.0-or-later",
+  "authors": [
+    {
+      "name": "Mignuti Media (Eduard Ditler)",
+      "email": "media@mignuti.com",
+      "homepage": "https://mignuti.com",
+      "role": "Developer"
+    }
+  ],
+  "support": {
+    "email": "media@mignuti.com"
+  },
+  "require": {
+    "php": "^8.1",
+    "ext-dom": "*",
+    "ext-libxml": "*",
+    "typo3/cms-core": "^12.4 || ^13.4 || ^14.3",
+    "typo3/cms-backend": "^12.4 || ^13.4 || ^14.3",
+    "typo3/cms-frontend": "^12.4 || ^13.4 || ^14.3"
+  },
+  "suggest": {
+    "typo3/cms-seo": "Fields description / no_index / canonical are used when present",
+    "mignuti/typo3-seo": "SEO traffic light; works side by side with the GEO traffic light",
+    "ext-sodium": "Needed to check the licence key of Mignuti SEO + GEO Pro (standard in PHP builds)"
+  },
+  "autoload": {
+    "psr-4": {
+      "Mignuti\\Geo\\": "Classes/"
+    }
+  },
+  "extra": {
+    "typo3/cms": {
+      "extension-key": "mignuti_geo"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en" datatype="plaintext" original="EXT:mignuti_geo/Resources/Private/Language/locallang_db.xlf" product-name="mignuti_geo">
+    <header/>
+    <body>
+      <trans-unit id="pages.tab" xml:space="preserve">
+        <source>AI visibility</source>
+      </trans-unit>
+      <trans-unit id="pages.tx_mignutigeo_analysis" xml:space="preserve">
+        <source>GEO check (AI visibility)</source>
+      </trans-unit>
+      <trans-unit id="pages.tx_mignutigeo_article" xml:space="preserve">
+        <source>Mark as article</source>
+      </trans-unit>
+      <trans-unit id="pages.tx_mignutigeo_article.description" xml:space="preserve">
+        <source>For news, guides and blog posts: structured data "Article" with author (tab Metadata) and date.</source>
+      </trans-unit>
+      <trans-unit id="pages.tx_mignutigeo_exclude" xml:space="preserve">
+        <source>Leave out for AI agents</source>
+      </trans-unit>
+      <trans-unit id="pages.tx_mignutigeo_exclude.description" xml:space="preserve">
+        <source>Not listed in llms.txt / llms-full.txt and no Markdown version. The page itself stays visible and indexable.</source>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

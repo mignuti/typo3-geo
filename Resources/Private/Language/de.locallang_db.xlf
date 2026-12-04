@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en" target-language="de" datatype="plaintext" original="EXT:mignuti_geo/Resources/Private/Language/locallang_db.xlf" product-name="mignuti_geo">
+    <header/>
+    <body>
+      <trans-unit id="pages.tab" approved="yes" xml:space="preserve">
+        <source>AI visibility</source>
+        <target>KI-Sichtbarkeit</target>
+      </trans-unit>
+      <trans-unit id="pages.tx_mignutigeo_analysis" approved="yes" xml:space="preserve">
+        <source>GEO check (AI visibility)</source>
+        <target>GEO-Prüfung (KI-Sichtbarkeit)</target>
+      </trans-unit>
+      <trans-unit id="pages.tx_mignutigeo_article" approved="yes" xml:space="preserve">
+        <source>Mark as article</source>
+        <target>Als Artikel auszeichnen</target>
+      </trans-unit>
+      <trans-unit id="pages.tx_mignutigeo_article.description" approved="yes" xml:space="preserve">
+        <source>For news, guides and blog posts: structured data "Article" with author (tab Metadata) and date.</source>
+        <target>Für Neuigkeiten, Ratgeber und Blogbeiträge: strukturierte Daten „Article“ mit Autor (Reiter Metadaten) und Datum.</target>
+      </trans-unit>
+      <trans-unit id="pages.tx_mignutigeo_exclude" approved="yes" xml:space="preserve">
+        <source>Leave out for AI agents</source>
+        <target>Für KI-Agenten weglassen</target>
+      </trans-unit>
+      <trans-unit id="pages.tx_mignutigeo_exclude.description" approved="yes" xml:space="preserve">
+        <source>Not listed in llms.txt / llms-full.txt and no Markdown version. The page itself stays visible and indexable.</source>
+        <target>Nicht in llms.txt / llms-full.txt aufgeführt und keine Markdown-Fassung. Die Seite selbst bleibt sichtbar und indexierbar.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

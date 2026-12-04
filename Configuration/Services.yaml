@@ -1,0 +1,37 @@
+# No scanning of Classes/: the classes are plain PHP, created with GeneralUtility::makeInstance (TYPO3 12-14).
+services:
+  _defaults:
+    autowire: true
+    autoconfigure: true
+    public: false
+
+  Mignuti\Geo\Controller\ModuleController:
+    public: true
+
+  Mignuti\Geo\Controller\AjaxController:
+    public: true
+
+  Mignuti\Geo\Middleware\Endpoints:
+    public: true
+
+  Mignuti\Geo\Middleware\PreviewAccess:
+    public: true
+
+  Mignuti\Geo\EventListener\PageModuleHeader:
+    tags:
+      - name: event.listener
+        identifier: 'mignuti-geo/page-module-header'
+        event: TYPO3\CMS\Backend\Controller\Event\ModifyPageLayoutContentEvent
+
+  Mignuti\Geo\EventListener\SchemaInjector:
+    tags:
+      - name: event.listener
+        identifier: 'mignuti-geo/schema'
+        event: TYPO3\CMS\Frontend\Event\AfterCacheableContentIsGeneratedEvent
+
+  Mignuti\Geo\Command\AnalyzeCommand:
+    tags:
+      - name: console.command
+        command: 'mignuti-geo:analyze'
+        description: 'Mignuti GEO: check the AI visibility (answer readiness) of the pages of a site and remove old AI visit totals'
+        schedulable: true

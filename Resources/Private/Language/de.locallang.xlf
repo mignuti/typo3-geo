@@ -1,0 +1,896 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en" target-language="de" datatype="plaintext" original="EXT:mignuti_geo/Resources/Private/Language/locallang.xlf" product-name="mignuti_geo">
+    <header/>
+    <body>
+      <trans-unit id="status.good" approved="yes" xml:space="preserve">
+        <source>Good</source>
+        <target>Gut</target>
+      </trans-unit>
+      <trans-unit id="status.ok" approved="yes" xml:space="preserve">
+        <source>Can be improved</source>
+        <target>Verbesserungswürdig</target>
+      </trans-unit>
+      <trans-unit id="status.bad" approved="yes" xml:space="preserve">
+        <source>Problems</source>
+        <target>Probleme</target>
+      </trans-unit>
+      <trans-unit id="status.none" approved="yes" xml:space="preserve">
+        <source>Not checked yet</source>
+        <target>Noch nicht geprüft</target>
+      </trans-unit>
+      <trans-unit id="status.skip" approved="yes" xml:space="preserve">
+        <source>Not rated</source>
+        <target>Nicht bewertet</target>
+      </trans-unit>
+      <trans-unit id="status.checking" approved="yes" xml:space="preserve">
+        <source>Checking …</source>
+        <target>Wird geprüft …</target>
+      </trans-unit>
+      <trans-unit id="status.error" approved="yes" xml:space="preserve">
+        <source>The check could not run. Please try again.</source>
+        <target>Die Prüfung konnte nicht laufen. Bitte versuchen Sie es erneut.</target>
+      </trans-unit>
+      <trans-unit id="ui.refresh" approved="yes" xml:space="preserve">
+        <source>Check again</source>
+        <target>Erneut prüfen</target>
+      </trans-unit>
+      <trans-unit id="ui.score" approved="yes" xml:space="preserve">
+        <source>Score: %s/100</source>
+        <target>Punkte: %s/100</target>
+      </trans-unit>
+      <trans-unit id="ui.words" approved="yes" xml:space="preserve">
+        <source>%s words</source>
+        <target>%s Wörter</target>
+      </trans-unit>
+      <trans-unit id="ui.region" approved="yes" xml:space="preserve">
+        <source>AI visibility (GEO check)</source>
+        <target>KI-Sichtbarkeit (GEO-Prüfung)</target>
+      </trans-unit>
+      <trans-unit id="ui.unsaved" approved="yes" xml:space="preserve">
+        <source>Save the page once, then it can be checked.</source>
+        <target>Speichern Sie die Seite einmal, dann kann sie geprüft werden.</target>
+      </trans-unit>
+      <trans-unit id="ui.showGood" approved="yes" xml:space="preserve">
+        <source>Show %s passed checks</source>
+        <target>%s erfüllte Punkte anzeigen</target>
+      </trans-unit>
+      <trans-unit id="ui.intro" approved="yes" xml:space="preserve">
+        <source>Shows what helps AI search engines and assistants (ChatGPT, Perplexity, Google AI Overviews, Claude) to find, understand and quote this page. These are signs that make a page easier to quote – nobody can promise that an assistant will quote it.</source>
+        <target>Zeigt, was KI-Suchmaschinen und Assistenten (ChatGPT, Perplexity, Google-KI-Übersichten, Claude) hilft, diese Seite zu finden, zu verstehen und zu zitieren. Das sind Merkmale, die eine Seite leichter zitierbar machen – dass ein Assistent sie zitiert, kann niemand versprechen.</target>
+      </trans-unit>
+      <trans-unit id="ui.markdown" approved="yes" xml:space="preserve">
+        <source>Open the Markdown version (what AI agents read)</source>
+        <target>Markdown-Fassung öffnen (das lesen KI-Agenten)</target>
+      </trans-unit>
+      <trans-unit id="icon.good" approved="yes" xml:space="preserve">
+        <source>Good</source>
+        <target>Gut</target>
+      </trans-unit>
+      <trans-unit id="icon.ok" approved="yes" xml:space="preserve">
+        <source>Improvement</source>
+        <target>Verbesserung</target>
+      </trans-unit>
+      <trans-unit id="icon.bad" approved="yes" xml:space="preserve">
+        <source>Problem</source>
+        <target>Problem</target>
+      </trans-unit>
+      <trans-unit id="icon.info" approved="yes" xml:space="preserve">
+        <source>Note</source>
+        <target>Hinweis</target>
+      </trans-unit>
+      <trans-unit id="summary" approved="yes" xml:space="preserve">
+        <source>%s problems, %s improvements</source>
+        <target>%s Probleme, %s Verbesserungen</target>
+      </trans-unit>
+      <trans-unit id="error.not_found" approved="yes" xml:space="preserve">
+        <source>The page was not found.</source>
+        <target>Die Seite wurde nicht gefunden.</target>
+      </trans-unit>
+      <trans-unit id="error.no_site" approved="yes" xml:space="preserve">
+        <source>The page does not belong to a site.</source>
+        <target>Die Seite gehört zu keiner Site.</target>
+      </trans-unit>
+      <trans-unit id="error.token" approved="yes" xml:space="preserve">
+        <source>The session has expired. Please reload the page.</source>
+        <target>Die Sitzung ist abgelaufen. Bitte laden Sie die Seite neu.</target>
+      </trans-unit>
+      <trans-unit id="error.access" approved="yes" xml:space="preserve">
+        <source>You may not see this page.</source>
+        <target>Sie dürfen diese Seite nicht sehen.</target>
+      </trans-unit>
+      <trans-unit id="note.skip.doktype" approved="yes" xml:space="preserve">
+        <source>This page type is not rated (only normal pages).</source>
+        <target>Dieser Seitentyp wird nicht bewertet (nur normale Seiten).</target>
+      </trans-unit>
+      <trans-unit id="note.records" approved="yes" xml:space="preserve">
+        <source>The page could not be fetched (%s). The check used the content elements only; structured data and the page template were not seen.</source>
+        <target>Die Seite konnte nicht abgerufen werden (%s). Geprüft wurden nur die Inhaltselemente; strukturierte Daten und das Seiten-Template waren nicht sichtbar.</target>
+      </trans-unit>
+      <trans-unit id="note.scope" approved="yes" xml:space="preserve">
+        <source>The content area "%s" was not found, so the whole page without header, navigation and footer was checked.</source>
+        <target>Der Inhaltsbereich „%s“ wurde nicht gefunden, daher wurde die ganze Seite ohne Kopf, Navigation und Fußzeile geprüft.</target>
+      </trans-unit>
+      <trans-unit id="note.blocked" approved="yes" xml:space="preserve">
+        <source>Blocked AI search crawlers: %s</source>
+        <target>Gesperrte KI-Such-Crawler: %s</target>
+      </trans-unit>
+      <trans-unit id="group.access" approved="yes" xml:space="preserve">
+        <source>Access</source>
+        <target>Zugang</target>
+      </trans-unit>
+      <trans-unit id="group.answers" approved="yes" xml:space="preserve">
+        <source>Answers</source>
+        <target>Antworten</target>
+      </trans-unit>
+      <trans-unit id="group.content" approved="yes" xml:space="preserve">
+        <source>Content</source>
+        <target>Inhalt</target>
+      </trans-unit>
+      <trans-unit id="group.trust" approved="yes" xml:space="preserve">
+        <source>Trust</source>
+        <target>Vertrauen</target>
+      </trans-unit>
+      <trans-unit id="check.indexable" approved="yes" xml:space="preserve">
+        <source>Indexable</source>
+        <target>Indexierbar</target>
+      </trans-unit>
+      <trans-unit id="check.indexable.good" approved="yes" xml:space="preserve">
+        <source>The page may appear in search engines, so AI search can find it.</source>
+        <target>Die Seite darf in Suchmaschinen erscheinen, die KI-Suche kann sie also finden.</target>
+      </trans-unit>
+      <trans-unit id="check.indexable.bad" approved="yes" xml:space="preserve">
+        <source>The page is set to noindex. AI search engines that build on search indexes will not show it.</source>
+        <target>Die Seite steht auf noindex. KI-Suchmaschinen, die auf Suchindizes aufbauen, zeigen sie nicht.</target>
+      </trans-unit>
+      <trans-unit id="check.crawlers" approved="yes" xml:space="preserve">
+        <source>AI search crawlers</source>
+        <target>KI-Such-Crawler</target>
+      </trans-unit>
+      <trans-unit id="check.crawlers.good" approved="yes" xml:space="preserve">
+        <source>AI search crawlers may read the site.</source>
+        <target>KI-Such-Crawler dürfen die Website lesen.</target>
+      </trans-unit>
+      <trans-unit id="check.crawlers.bad" approved="yes" xml:space="preserve">
+        <source>All AI search crawlers are blocked in robots.txt. AI search cannot cite this page.</source>
+        <target>Alle KI-Such-Crawler sind in der robots.txt gesperrt. Die KI-Suche kann diese Seite nicht zitieren.</target>
+      </trans-unit>
+      <trans-unit id="check.crawlers.ok" approved="yes" xml:space="preserve">
+        <source>%s AI search crawlers are blocked in robots.txt. These assistants cannot cite the page.</source>
+        <target>%s KI-Such-Crawler sind in der robots.txt gesperrt. Diese Assistenten können die Seite nicht zitieren.</target>
+      </trans-unit>
+      <trans-unit id="check.crawlers.ok.one" approved="yes" xml:space="preserve">
+        <source>%s AI search crawler is blocked in robots.txt. That assistant cannot cite the page.</source>
+        <target>%s KI-Such-Crawler ist in der robots.txt gesperrt. Dieser Assistent kann die Seite nicht zitieren.</target>
+      </trans-unit>
+      <trans-unit id="check.schema" approved="yes" xml:space="preserve">
+        <source>Structured data</source>
+        <target>Strukturierte Daten</target>
+      </trans-unit>
+      <trans-unit id="check.schema.good" approved="yes" xml:space="preserve">
+        <source>Structured data present (%s).</source>
+        <target>Strukturierte Daten vorhanden (%s).</target>
+      </trans-unit>
+      <trans-unit id="check.schema.missing" approved="yes" xml:space="preserve">
+        <source>Structured data missing for this page: %s. Mark the page as article in the tab "AI visibility" or switch on structured data in the site settings.</source>
+        <target>Für diese Seite fehlen strukturierte Daten: %s. Markieren Sie die Seite im Reiter „KI-Sichtbarkeit“ als Artikel oder schalten Sie strukturierte Daten in den Site-Einstellungen ein.</target>
+      </trans-unit>
+      <trans-unit id="check.schema.none" approved="yes" xml:space="preserve">
+        <source>No structured data found. Switch on structured data of Mignuti GEO in the site settings.</source>
+        <target>Keine strukturierten Daten gefunden. Schalten Sie die strukturierten Daten von Mignuti GEO in den Site-Einstellungen ein.</target>
+      </trans-unit>
+      <trans-unit id="check.lead" approved="yes" xml:space="preserve">
+        <source>Summary at the start</source>
+        <target>Zusammenfassung am Anfang</target>
+      </trans-unit>
+      <trans-unit id="check.lead.empty" approved="yes" xml:space="preserve">
+        <source>The page has no text yet.</source>
+        <target>Die Seite hat noch keinen Text.</target>
+      </trans-unit>
+      <trans-unit id="check.lead.good" approved="yes" xml:space="preserve">
+        <source>The first paragraph sums up the page in %s words. Assistants like to quote such a paragraph.</source>
+        <target>Der erste Absatz fasst die Seite in %s Wörtern zusammen. Solche Absätze zitieren Assistenten gern.</target>
+      </trans-unit>
+      <trans-unit id="check.lead.good.one" approved="yes" xml:space="preserve">
+        <source>The first paragraph sums up the page in %s word.</source>
+        <target>Der erste Absatz fasst die Seite in %s Wort zusammen.</target>
+      </trans-unit>
+      <trans-unit id="check.lead.long" approved="yes" xml:space="preserve">
+        <source>The first paragraph has %1$s words. Keep the key statement short (up to %2$s words) and put details after it.</source>
+        <target>Der erste Absatz hat %1$s Wörter. Halten Sie die Kernaussage kurz (bis %2$s Wörter) und bringen Sie Details danach.</target>
+      </trans-unit>
+      <trans-unit id="check.lead.short" approved="yes" xml:space="preserve">
+        <source>Start with a short paragraph (up to %s words) that answers the main question of the page.</source>
+        <target>Beginnen Sie mit einem kurzen Absatz (bis %s Wörter), der die Hauptfrage der Seite beantwortet.</target>
+      </trans-unit>
+      <trans-unit id="check.question_headings" approved="yes" xml:space="preserve">
+        <source>Question headings</source>
+        <target>Fragen-Überschriften</target>
+      </trans-unit>
+      <trans-unit id="check.question_headings.good" approved="yes" xml:space="preserve">
+        <source>%s subheadings are phrased as questions people ask. That makes it easy to match the page to questions.</source>
+        <target>%s Zwischenüberschriften sind als Fragen formuliert, wie Menschen sie stellen. So lässt sich die Seite Fragen leicht zuordnen.</target>
+      </trans-unit>
+      <trans-unit id="check.question_headings.good.one" approved="yes" xml:space="preserve">
+        <source>%s subheading is phrased as a question people ask.</source>
+        <target>%s Zwischenüberschrift ist als Frage formuliert, wie Menschen sie stellen.</target>
+      </trans-unit>
+      <trans-unit id="check.question_headings.bad" approved="yes" xml:space="preserve">
+        <source>Long text without subheadings. Structure it with subheadings, ideally phrased as questions.</source>
+        <target>Langer Text ohne Zwischenüberschriften. Gliedern Sie ihn mit Zwischenüberschriften, am besten als Fragen formuliert.</target>
+      </trans-unit>
+      <trans-unit id="check.question_headings.some" approved="yes" xml:space="preserve">
+        <source>Phrase some subheadings as questions your readers ask, for example "How long does the course take?".</source>
+        <target>Formulieren Sie einige Zwischenüberschriften als Fragen, die Ihre Leser stellen, z. B. „Wie lange dauert das Studium?“.</target>
+      </trans-unit>
+      <trans-unit id="check.question_headings.short" approved="yes" xml:space="preserve">
+        <source>Short page: question headings become useful once the text grows.</source>
+        <target>Kurze Seite: Fragen-Überschriften lohnen sich, sobald der Text wächst.</target>
+      </trans-unit>
+      <trans-unit id="check.direct_answers" approved="yes" xml:space="preserve">
+        <source>Direct answers</source>
+        <target>Direkte Antworten</target>
+      </trans-unit>
+      <trans-unit id="check.direct_answers.info" approved="yes" xml:space="preserve">
+        <source>Applies to question headings.</source>
+        <target>Gilt für Fragen-Überschriften.</target>
+      </trans-unit>
+      <trans-unit id="check.direct_answers.good" approved="yes" xml:space="preserve">
+        <source>%1$s of %2$s questions are answered directly in the first paragraph below the heading.</source>
+        <target>%1$s von %2$s Fragen werden direkt im ersten Absatz unter der Überschrift beantwortet.</target>
+      </trans-unit>
+      <trans-unit id="check.direct_answers.ok" approved="yes" xml:space="preserve">
+        <source>Only %1$s of %2$s questions get a short answer (up to %3$s words) right below the heading. Answer first, then explain.</source>
+        <target>Nur %1$s von %2$s Fragen bekommen direkt unter der Überschrift eine kurze Antwort (bis %3$s Wörter). Erst antworten, dann erklären.</target>
+      </trans-unit>
+      <trans-unit id="check.length" approved="yes" xml:space="preserve">
+        <source>Substance</source>
+        <target>Substanz</target>
+      </trans-unit>
+      <trans-unit id="check.length.good" approved="yes" xml:space="preserve">
+        <source>%s words: enough substance to quote.</source>
+        <target>%s Wörter: genug Substanz zum Zitieren.</target>
+      </trans-unit>
+      <trans-unit id="check.length.good.one" approved="yes" xml:space="preserve">
+        <source>%s word.</source>
+        <target>%s Wort.</target>
+      </trans-unit>
+      <trans-unit id="check.length.ok" approved="yes" xml:space="preserve">
+        <source>%1$s words. Pages with at least %2$s words give assistants more to work with.</source>
+        <target>%1$s Wörter. Seiten mit mindestens %2$s Wörtern geben Assistenten mehr Stoff.</target>
+      </trans-unit>
+      <trans-unit id="check.length.bad" approved="yes" xml:space="preserve">
+        <source>Only %s words. There is hardly anything an assistant could quote.</source>
+        <target>Nur %s Wörter. Ein Assistent findet kaum etwas zum Zitieren.</target>
+      </trans-unit>
+      <trans-unit id="check.length.bad.one" approved="yes" xml:space="preserve">
+        <source>Only %s word. There is hardly anything an assistant could quote.</source>
+        <target>Nur %s Wort. Ein Assistent findet kaum etwas zum Zitieren.</target>
+      </trans-unit>
+      <trans-unit id="check.structure" approved="yes" xml:space="preserve">
+        <source>Lists and tables</source>
+        <target>Listen und Tabellen</target>
+      </trans-unit>
+      <trans-unit id="check.structure.info" approved="yes" xml:space="preserve">
+        <source>Short page: lists or tables are optional.</source>
+        <target>Kurze Seite: Listen oder Tabellen sind optional.</target>
+      </trans-unit>
+      <trans-unit id="check.structure.good" approved="yes" xml:space="preserve">
+        <source>The page uses lists or tables. Assistants extract such information easily.</source>
+        <target>Die Seite nutzt Listen oder Tabellen. Solche Angaben können Assistenten leicht übernehmen.</target>
+      </trans-unit>
+      <trans-unit id="check.structure.ok" approved="yes" xml:space="preserve">
+        <source>Put steps, dates or comparisons into lists or tables. They are easy to extract.</source>
+        <target>Fassen Sie Schritte, Termine oder Vergleiche in Listen oder Tabellen. Die lassen sich leicht übernehmen.</target>
+      </trans-unit>
+      <trans-unit id="check.paragraphs" approved="yes" xml:space="preserve">
+        <source>Paragraph length</source>
+        <target>Absatzlänge</target>
+      </trans-unit>
+      <trans-unit id="check.paragraphs.info" approved="yes" xml:space="preserve">
+        <source>No paragraphs found.</source>
+        <target>Keine Absätze gefunden.</target>
+      </trans-unit>
+      <trans-unit id="check.paragraphs.good" approved="yes" xml:space="preserve">
+        <source>Paragraphs have %s words on average: easy to quote.</source>
+        <target>Absätze haben im Schnitt %s Wörter: gut zitierbar.</target>
+      </trans-unit>
+      <trans-unit id="check.paragraphs.ok" approved="yes" xml:space="preserve">
+        <source>Paragraphs have %1$s words on average (longest: %2$s). Split long paragraphs so each makes one point.</source>
+        <target>Absätze haben im Schnitt %1$s Wörter (längster: %2$s). Teilen Sie lange Absätze, sodass jeder einen Gedanken trägt.</target>
+      </trans-unit>
+      <trans-unit id="check.facts" approved="yes" xml:space="preserve">
+        <source>Facts and figures</source>
+        <target>Fakten und Zahlen</target>
+      </trans-unit>
+      <trans-unit id="check.facts.info" approved="yes" xml:space="preserve">
+        <source>Short page: no check for facts and figures.</source>
+        <target>Kurze Seite: keine Prüfung auf Fakten und Zahlen.</target>
+      </trans-unit>
+      <trans-unit id="check.facts.good" approved="yes" xml:space="preserve">
+        <source>%s concrete figures (numbers, prices, dates). Specific facts are quoted more often.</source>
+        <target>%s konkrete Zahlen (Mengen, Preise, Daten). Konkrete Fakten werden häufiger zitiert.</target>
+      </trans-unit>
+      <trans-unit id="check.facts.good.one" approved="yes" xml:space="preserve">
+        <source>%s concrete figure (number, price, date).</source>
+        <target>%s konkrete Zahl (Menge, Preis, Datum).</target>
+      </trans-unit>
+      <trans-unit id="check.facts.ok" approved="yes" xml:space="preserve">
+        <source>%1$s figures found. Add concrete numbers, dates, prices or measurements (about %2$s for this length).</source>
+        <target>%1$s Zahlen gefunden. Ergänzen Sie konkrete Zahlen, Termine, Preise oder Maße (etwa %2$s bei dieser Länge).</target>
+      </trans-unit>
+      <trans-unit id="check.facts.bad" approved="yes" xml:space="preserve">
+        <source>No concrete figures. Add numbers, dates, prices or measurements where they fit.</source>
+        <target>Keine konkreten Zahlen. Ergänzen Sie Zahlen, Termine, Preise oder Maße, wo sie passen.</target>
+      </trans-unit>
+      <trans-unit id="check.sources" approved="yes" xml:space="preserve">
+        <source>Sources</source>
+        <target>Quellen</target>
+      </trans-unit>
+      <trans-unit id="check.sources.good" approved="yes" xml:space="preserve">
+        <source>The page cites sources (external links: %1$s, quotes: %2$s). That builds trust.</source>
+        <target>Die Seite nennt Quellen (externe Links: %1$s, Zitate: %2$s). Das schafft Vertrauen.</target>
+      </trans-unit>
+      <trans-unit id="check.sources.ok" approved="yes" xml:space="preserve">
+        <source>No sources yet. Link to studies, standards or official pages where you make claims.</source>
+        <target>Noch keine Quellen. Verlinken Sie Studien, Normen oder offizielle Seiten, wo Sie Aussagen treffen.</target>
+      </trans-unit>
+      <trans-unit id="check.freshness" approved="yes" xml:space="preserve">
+        <source>Up to date</source>
+        <target>Aktualität</target>
+      </trans-unit>
+      <trans-unit id="check.freshness.info" approved="yes" xml:space="preserve">
+        <source>No date available.</source>
+        <target>Kein Datum verfügbar.</target>
+      </trans-unit>
+      <trans-unit id="check.freshness.now" approved="yes" xml:space="preserve">
+        <source>Updated this month.</source>
+        <target>Diesen Monat aktualisiert.</target>
+      </trans-unit>
+      <trans-unit id="check.freshness.good" approved="yes" xml:space="preserve">
+        <source>Updated %s months ago.</source>
+        <target>Vor %s Monaten aktualisiert.</target>
+      </trans-unit>
+      <trans-unit id="check.freshness.good.one" approved="yes" xml:space="preserve">
+        <source>Updated %s month ago.</source>
+        <target>Vor %s Monat aktualisiert.</target>
+      </trans-unit>
+      <trans-unit id="check.freshness.ok" approved="yes" xml:space="preserve">
+        <source>Last updated %s months ago. Check whether everything is still correct and update the page (field "Last updated" in the tab Metadata).</source>
+        <target>Zuletzt vor %s Monaten aktualisiert. Prüfen Sie, ob noch alles stimmt, und aktualisieren Sie die Seite (Feld „Zuletzt aktualisiert“ im Reiter Metadaten).</target>
+      </trans-unit>
+      <trans-unit id="check.freshness.bad" approved="yes" xml:space="preserve">
+        <source>Last updated %s months ago. Outdated pages are cited less often.</source>
+        <target>Zuletzt vor %s Monaten aktualisiert. Veraltete Seiten werden seltener zitiert.</target>
+      </trans-unit>
+      <trans-unit id="check.author" approved="yes" xml:space="preserve">
+        <source>Author</source>
+        <target>Autor</target>
+      </trans-unit>
+      <trans-unit id="check.author.good" approved="yes" xml:space="preserve">
+        <source>The author is named.</source>
+        <target>Der Autor ist genannt.</target>
+      </trans-unit>
+      <trans-unit id="check.author.ok" approved="yes" xml:space="preserve">
+        <source>No author name. Enter it in the page properties (tab Metadata, field "Author"); articles by a named, knowledgeable author earn more trust.</source>
+        <target>Kein Autorenname. Tragen Sie ihn in den Seiteneigenschaften ein (Reiter Metadaten, Feld „Autor“); Artikel eines genannten, fachkundigen Autors genießen mehr Vertrauen.</target>
+      </trans-unit>
+      <trans-unit id="box.failed" approved="yes" xml:space="preserve">
+        <source>The check could not run. Open the page properties to check again.</source>
+        <target>Die Prüfung konnte nicht laufen. Öffnen Sie die Seiteneigenschaften, um erneut zu prüfen.</target>
+      </trans-unit>
+      <trans-unit id="box.first" approved="yes" xml:space="preserve">
+        <source>AI visibility: being checked for the first time …</source>
+        <target>KI-Sichtbarkeit: wird zum ersten Mal geprüft …</target>
+      </trans-unit>
+      <trans-unit id="box.title" approved="yes" xml:space="preserve">
+        <source>AI visibility: %s · %s points</source>
+        <target>KI-Sichtbarkeit: %s · %s Punkte</target>
+      </trans-unit>
+      <trans-unit id="box.updating" approved="yes" xml:space="preserve">
+        <source>Content changed – checking again …</source>
+        <target>Inhalt geändert – wird neu geprüft …</target>
+      </trans-unit>
+      <trans-unit id="box.analyzed" approved="yes" xml:space="preserve">
+        <source>checked %s</source>
+        <target>geprüft %s</target>
+      </trans-unit>
+      <trans-unit id="box.more" approved="yes" xml:space="preserve">
+        <source>%s more in the page properties</source>
+        <target>%s weitere in den Seiteneigenschaften</target>
+      </trans-unit>
+      <trans-unit id="box.edit" approved="yes" xml:space="preserve">
+        <source>GEO details</source>
+        <target>GEO-Details</target>
+      </trans-unit>
+      <trans-unit id="box.overview" approved="yes" xml:space="preserve">
+        <source>All pages</source>
+        <target>Alle Seiten</target>
+      </trans-unit>
+      <trans-unit id="module.title" approved="yes" xml:space="preserve">
+        <source>AI visibility</source>
+        <target>KI-Sichtbarkeit</target>
+      </trans-unit>
+      <trans-unit id="module.intro" approved="yes" xml:space="preserve">
+        <source>How AI search engines and assistants can reach, read and quote this site: crawler rules, llms.txt, Markdown versions, structured data, visits of AI crawlers and the GEO traffic light of every page.</source>
+        <target>Wie KI-Suchmaschinen und Assistenten diese Website erreichen, lesen und zitieren können: Crawler-Regeln, llms.txt, Markdown-Fassungen, strukturierte Daten, Besuche von KI-Crawlern und die GEO-Ampel jeder Seite.</target>
+      </trans-unit>
+      <trans-unit id="module.selectPage" approved="yes" xml:space="preserve">
+        <source>Select a page in the page tree.</source>
+        <target>Wählen Sie links im Seitenbaum eine Seite.</target>
+      </trans-unit>
+      <trans-unit id="module.noSite" approved="yes" xml:space="preserve">
+        <source>This page does not belong to a site or you may not see it.</source>
+        <target>Diese Seite gehört zu keiner Site oder Sie dürfen sie nicht sehen.</target>
+      </trans-unit>
+      <trans-unit id="tab.overview" approved="yes" xml:space="preserve">
+        <source>Overview</source>
+        <target>Übersicht</target>
+      </trans-unit>
+      <trans-unit id="tab.pages" approved="yes" xml:space="preserve">
+        <source>Pages</source>
+        <target>Seiten</target>
+      </trans-unit>
+      <trans-unit id="tab.crawlers" approved="yes" xml:space="preserve">
+        <source>Crawlers</source>
+        <target>Crawler</target>
+      </trans-unit>
+      <trans-unit id="module.status" approved="yes" xml:space="preserve">
+        <source>Status</source>
+        <target>Status</target>
+      </trans-unit>
+      <trans-unit id="module.all" approved="yes" xml:space="preserve">
+        <source>All</source>
+        <target>Alle</target>
+      </trans-unit>
+      <trans-unit id="module.search" approved="yes" xml:space="preserve">
+        <source>Search</source>
+        <target>Suche</target>
+      </trans-unit>
+      <trans-unit id="module.apply" approved="yes" xml:space="preserve">
+        <source>Filter</source>
+        <target>Filtern</target>
+      </trans-unit>
+      <trans-unit id="module.reset" approved="yes" xml:space="preserve">
+        <source>Reset</source>
+        <target>Zurücksetzen</target>
+      </trans-unit>
+      <trans-unit id="module.analyzeStale" approved="yes" xml:space="preserve">
+        <source>Check new and changed pages (%s)</source>
+        <target>Neue und geänderte Seiten prüfen (%s)</target>
+      </trans-unit>
+      <trans-unit id="module.analyzeAll" approved="yes" xml:space="preserve">
+        <source>Check all pages again</source>
+        <target>Alle Seiten neu prüfen</target>
+      </trans-unit>
+      <trans-unit id="module.export" approved="yes" xml:space="preserve">
+        <source>CSV export</source>
+        <target>CSV-Export</target>
+      </trans-unit>
+      <trans-unit id="module.page" approved="yes" xml:space="preserve">
+        <source>Page</source>
+        <target>Seite</target>
+      </trans-unit>
+      <trans-unit id="module.score" approved="yes" xml:space="preserve">
+        <source>Points</source>
+        <target>Punkte</target>
+      </trans-unit>
+      <trans-unit id="module.issues" approved="yes" xml:space="preserve">
+        <source>Open points</source>
+        <target>Offene Punkte</target>
+      </trans-unit>
+      <trans-unit id="module.analyzed" approved="yes" xml:space="preserve">
+        <source>Checked</source>
+        <target>Geprüft</target>
+      </trans-unit>
+      <trans-unit id="module.stale" approved="yes" xml:space="preserve">
+        <source>changed since</source>
+        <target>seitdem geändert</target>
+      </trans-unit>
+      <trans-unit id="module.edit" approved="yes" xml:space="preserve">
+        <source>Edit</source>
+        <target>Bearbeiten</target>
+      </trans-unit>
+      <trans-unit id="module.empty" approved="yes" xml:space="preserve">
+        <source>No pages found.</source>
+        <target>Keine Seiten gefunden.</target>
+      </trans-unit>
+      <trans-unit id="module.hidden" approved="yes" xml:space="preserve">
+        <source>hidden</source>
+        <target>versteckt</target>
+      </trans-unit>
+      <trans-unit id="module.noindex" approved="yes" xml:space="preserve">
+        <source>noindex</source>
+        <target>noindex</target>
+      </trans-unit>
+      <trans-unit id="module.excluded" approved="yes" xml:space="preserve">
+        <source>left out for AI</source>
+        <target>für KI weggelassen</target>
+      </trans-unit>
+      <trans-unit id="module.article" approved="yes" xml:space="preserve">
+        <source>article</source>
+        <target>Artikel</target>
+      </trans-unit>
+      <trans-unit id="module.truncated" approved="yes" xml:space="preserve">
+        <source>Only the first 3000 pages are shown.</source>
+        <target>Es werden nur die ersten 3000 Seiten angezeigt.</target>
+      </trans-unit>
+      <trans-unit id="module.more" approved="yes" xml:space="preserve">
+        <source>%s more</source>
+        <target>%s weitere</target>
+      </trans-unit>
+      <trans-unit id="module.continue" approved="yes" xml:space="preserve">
+        <source>Continue (%s left)</source>
+        <target>Weiter (%s offen)</target>
+      </trans-unit>
+      <trans-unit id="module.done" approved="yes" xml:space="preserve">
+        <source>%s pages checked.</source>
+        <target>%s Seiten geprüft.</target>
+      </trans-unit>
+      <trans-unit id="module.words" approved="yes" xml:space="preserve">
+        <source>Words</source>
+        <target>Wörter</target>
+      </trans-unit>
+      <trans-unit id="module.visits" approved="yes" xml:space="preserve">
+        <source>AI crawler visits (30 days)</source>
+        <target>KI-Crawler-Besuche (30 Tage)</target>
+      </trans-unit>
+      <trans-unit id="module.language" approved="yes" xml:space="preserve">
+        <source>Language</source>
+        <target>Sprache</target>
+      </trans-unit>
+      <trans-unit id="module.pending" approved="yes" xml:space="preserve">
+        <source>Not checked or changed</source>
+        <target>Ungeprüft oder geändert</target>
+      </trans-unit>
+      <trans-unit id="overview.access" approved="yes" xml:space="preserve">
+        <source>Access for AI search</source>
+        <target>Zugang für die KI-Suche</target>
+      </trans-unit>
+      <trans-unit id="overview.search.good" approved="yes" xml:space="preserve">
+        <source>All AI search crawlers may read the site.</source>
+        <target>Alle KI-Such-Crawler dürfen die Website lesen.</target>
+      </trans-unit>
+      <trans-unit id="overview.search.blocked" approved="yes" xml:space="preserve">
+        <source>%1$s of %2$s AI search crawlers are blocked: %3$s</source>
+        <target>%1$s von %2$s KI-Such-Crawlern sind gesperrt: %3$s</target>
+      </trans-unit>
+      <trans-unit id="overview.blockedRules" approved="yes" xml:space="preserve">
+        <source>Crawlers blocked by Mignuti GEO: %s</source>
+        <target>Von Mignuti GEO gesperrte Crawler: %s</target>
+      </trans-unit>
+      <trans-unit id="overview.robotsRoute" approved="yes" xml:space="preserve">
+        <source>robots.txt comes from the site configuration; Mignuti GEO adds its rules at the end.</source>
+        <target>Die robots.txt kommt aus der Site-Konfiguration; Mignuti GEO hängt seine Regeln an.</target>
+      </trans-unit>
+      <trans-unit id="overview.robotsNone" approved="yes" xml:space="preserve">
+        <source>The site configuration has no robots.txt. Mignuti GEO answers /robots.txt only when it blocks crawlers.</source>
+        <target>Die Site-Konfiguration hat keine robots.txt. Mignuti GEO beantwortet /robots.txt nur, wenn es Crawler sperrt.</target>
+      </trans-unit>
+      <trans-unit id="overview.robotsFile" approved="yes" xml:space="preserve">
+        <source>There is a robots.txt file in the public folder. The web server sends that file, so the rules of Mignuti GEO do not reach crawlers. Remove the file and use the site configuration (static route) instead, or copy the rules from the tab "Crawlers" into the file.</source>
+        <target>Im öffentlichen Ordner liegt eine robots.txt-Datei. Der Webserver liefert diese Datei aus, daher erreichen die Regeln von Mignuti GEO die Crawler nicht. Entfernen Sie die Datei und nutzen Sie die Site-Konfiguration (statische Route) – oder kopieren Sie die Regeln aus dem Reiter „Crawler“ in die Datei.</target>
+      </trans-unit>
+      <trans-unit id="overview.robotsFileMissing" approved="yes" xml:space="preserve">
+        <source>Not blocked there: %s.</source>
+        <target>Dort nicht gesperrt: %s.</target>
+      </trans-unit>
+      <trans-unit id="overview.robotsFileCovered" approved="yes" xml:space="preserve">
+        <source>There is a robots.txt file in the public folder (the web server sends it). It already blocks every crawler that Mignuti GEO would block – fine, just keep it up to date by hand when you change the rules.</source>
+        <target>Im öffentlichen Ordner liegt eine robots.txt-Datei (der Webserver liefert sie aus). Sie sperrt bereits alle Crawler, die Mignuti GEO sperren würde – in Ordnung, bei geänderten Regeln aber von Hand nachziehen.</target>
+      </trans-unit>
+      <trans-unit id="module.records" approved="yes" xml:space="preserve">
+        <source>Detail pages of records</source>
+        <target>Datensatz-Detailseiten</target>
+      </trans-unit>
+      <trans-unit id="module.recordsIntro" approved="yes" xml:space="preserve">
+        <source>Pages that one plugin renders for many records (study programmes, news …), configured in the site settings (mignutiRecordPages). They are listed in llms.txt, and once checked their content is in llms-full.txt. Text, title and description come from the record or the plugin template – edit them there.</source>
+        <target>Seiten, die ein Plugin für viele Datensätze ausgibt (Studiengänge, News …), eingerichtet in den Site-Einstellungen (mignutiRecordPages). Sie stehen in der llms.txt, nach der Prüfung steht ihr Inhalt auch in der llms-full.txt. Text, Titel und Beschreibung kommen aus dem Datensatz bzw. der Plugin-Vorlage – bitte dort pflegen.</target>
+      </trans-unit>
+      <trans-unit id="module.recordsEmpty" approved="yes" xml:space="preserve">
+        <source>No detail pages match the filter.</source>
+        <target>Keine Detailseiten passen zum Filter.</target>
+      </trans-unit>
+      <trans-unit id="module.editRecord" approved="yes" xml:space="preserve">
+        <source>Edit record</source>
+        <target>Datensatz bearbeiten</target>
+      </trans-unit>
+      <trans-unit id="module.newtab" approved="yes" xml:space="preserve">
+        <source>opens in a new tab</source>
+        <target>öffnet in neuem Tab</target>
+      </trans-unit>
+      <trans-unit id="overview.llmsFile" approved="yes" xml:space="preserve">
+        <source>There is an llms.txt file in the public folder. The web server sends that file; Mignuti GEO does not replace it.</source>
+        <target>Im öffentlichen Ordner liegt eine llms.txt-Datei. Der Webserver liefert diese Datei aus; Mignuti GEO ersetzt sie nicht.</target>
+      </trans-unit>
+      <trans-unit id="overview.files" approved="yes" xml:space="preserve">
+        <source>Files for AI agents</source>
+        <target>Dateien für KI-Agenten</target>
+      </trans-unit>
+      <trans-unit id="overview.llms" approved="yes" xml:space="preserve">
+        <source>llms.txt</source>
+        <target>llms.txt</target>
+      </trans-unit>
+      <trans-unit id="overview.llmsFull" approved="yes" xml:space="preserve">
+        <source>llms-full.txt</source>
+        <target>llms-full.txt</target>
+      </trans-unit>
+      <trans-unit id="overview.markdown" approved="yes" xml:space="preserve">
+        <source>Markdown versions (.md)</source>
+        <target>Markdown-Fassungen (.md)</target>
+      </trans-unit>
+      <trans-unit id="overview.schema" approved="yes" xml:space="preserve">
+        <source>Structured data</source>
+        <target>Strukturierte Daten</target>
+      </trans-unit>
+      <trans-unit id="overview.stats" approved="yes" xml:space="preserve">
+        <source>AI visit statistics</source>
+        <target>Statistik der KI-Besuche</target>
+      </trans-unit>
+      <trans-unit id="overview.on" approved="yes" xml:space="preserve">
+        <source>on</source>
+        <target>an</target>
+      </trans-unit>
+      <trans-unit id="overview.off" approved="yes" xml:space="preserve">
+        <source>off</source>
+        <target>aus</target>
+      </trans-unit>
+      <trans-unit id="overview.markdownHome" approved="yes" xml:space="preserve">
+        <source>start page as Markdown</source>
+        <target>Startseite als Markdown</target>
+      </trans-unit>
+      <trans-unit id="overview.llmsHonest" approved="yes" xml:space="preserve">
+        <source>llms.txt is a proposed standard. So far it is read mainly by AI tools and coding assistants; large AI search engines do not rely on it. It costs nothing and does no harm, but it is no shortcut to more visibility.</source>
+        <target>llms.txt ist ein vorgeschlagener Standard. Bisher lesen es vor allem KI-Werkzeuge und Programmier-Assistenten; große KI-Suchmaschinen stützen sich nicht darauf. Es kostet nichts und schadet nicht, ist aber keine Abkürzung zu mehr Sichtbarkeit.</target>
+      </trans-unit>
+      <trans-unit id="overview.change" approved="yes" xml:space="preserve">
+        <source>Change the settings in Site Management → Settings (site "%s", category Mignuti GEO; the site needs the set "Mignuti GEO"). TYPO3 12: config/sites/&lt;site&gt;/settings.yaml, key mignutiGeo.</source>
+        <target>Ändern Sie die Einstellungen unter Seitenverwaltung → Einstellungen (Site „%s“, Kategorie Mignuti GEO; die Site braucht das Set „Mignuti GEO“). TYPO3 12: config/sites/&lt;site&gt;/settings.yaml, Schlüssel mignutiGeo.</target>
+      </trans-unit>
+      <trans-unit id="overview.visits" approved="yes" xml:space="preserve">
+        <source>Visits of AI crawlers (last %s days)</source>
+        <target>Besuche von KI-Crawlern (letzte %s Tage)</target>
+      </trans-unit>
+      <trans-unit id="overview.crawler" approved="yes" xml:space="preserve">
+        <source>Crawler</source>
+        <target>Crawler</target>
+      </trans-unit>
+      <trans-unit id="overview.vendor" approved="yes" xml:space="preserve">
+        <source>Provider</source>
+        <target>Anbieter</target>
+      </trans-unit>
+      <trans-unit id="overview.purpose" approved="yes" xml:space="preserve">
+        <source>Purpose</source>
+        <target>Zweck</target>
+      </trans-unit>
+      <trans-unit id="overview.hits" approved="yes" xml:space="preserve">
+        <source>Visits</source>
+        <target>Besuche</target>
+      </trans-unit>
+      <trans-unit id="overview.lastSeen" approved="yes" xml:space="preserve">
+        <source>Last seen</source>
+        <target>Zuletzt</target>
+      </trans-unit>
+      <trans-unit id="overview.noVisits" approved="yes" xml:space="preserve">
+        <source>No visits counted yet. AI crawlers often come by only every few days – check again later.</source>
+        <target>Noch keine Besuche gezählt. KI-Crawler kommen oft nur alle paar Tage vorbei – schauen Sie später noch einmal herein.</target>
+      </trans-unit>
+      <trans-unit id="overview.assistants" approved="yes" xml:space="preserve">
+        <source>Visitors from AI assistants</source>
+        <target>Besucher über KI-Assistenten</target>
+      </trans-unit>
+      <trans-unit id="overview.assistant" approved="yes" xml:space="preserve">
+        <source>Assistant</source>
+        <target>Assistent</target>
+      </trans-unit>
+      <trans-unit id="overview.noAssistants" approved="yes" xml:space="preserve">
+        <source>No visitors from AI assistants counted yet.</source>
+        <target>Noch keine Besucher über KI-Assistenten gezählt.</target>
+      </trans-unit>
+      <trans-unit id="overview.topPages" approved="yes" xml:space="preserve">
+        <source>Pages read most often by AI crawlers</source>
+        <target>Von KI-Crawlern am häufigsten gelesene Seiten</target>
+      </trans-unit>
+      <trans-unit id="overview.path" approved="yes" xml:space="preserve">
+        <source>Page</source>
+        <target>Seite</target>
+      </trans-unit>
+      <trans-unit id="overview.privacy" approved="yes" xml:space="preserve">
+        <source>Only daily totals per crawler or assistant and page are stored, for %s days: no IP address, no browser identifier, no cookie. Visitors count as "from an AI assistant" when the browser reports the assistant as referrer or the link carries utm_source. Requests answered by a cache in front of TYPO3 (reverse proxy, static file cache) are not counted.</source>
+        <target>Gespeichert werden nur Tagessummen je Crawler oder Assistent und Seite, für %s Tage: keine IP-Adresse, keine Browser-Kennung, kein Cookie. Besucher zählen als „über einen KI-Assistenten“, wenn der Browser den Assistenten als Herkunft meldet oder der Link utm_source trägt. Anfragen, die ein Cache vor TYPO3 beantwortet (Reverse Proxy, statischer Datei-Cache), werden nicht gezählt.</target>
+      </trans-unit>
+      <trans-unit id="crawlers.intro" approved="yes" xml:space="preserve">
+        <source>robots.txt is a request, not a lock: reputable providers follow it. Allowed crawlers are not listed in robots.txt, so they keep following the existing rules of the site.</source>
+        <target>Die robots.txt ist eine Bitte, kein Schloss: Seriöse Anbieter halten sich daran. Erlaubte Crawler werden nicht aufgeführt, damit für sie die bisherigen Regeln der Website weiter gelten.</target>
+      </trans-unit>
+      <trans-unit id="crawlers.purposes" approved="yes" xml:space="preserve">
+        <source>Rules by purpose</source>
+        <target>Regeln nach Zweck</target>
+      </trans-unit>
+      <trans-unit id="crawlers.rule" approved="yes" xml:space="preserve">
+        <source>Rule</source>
+        <target>Regel</target>
+      </trans-unit>
+      <trans-unit id="crawlers.single" approved="yes" xml:space="preserve">
+        <source>Single crawlers</source>
+        <target>Einzelne Crawler</target>
+      </trans-unit>
+      <trans-unit id="crawlers.token" approved="yes" xml:space="preserve">
+        <source>Crawler</source>
+        <target>Crawler</target>
+      </trans-unit>
+      <trans-unit id="crawlers.product" approved="yes" xml:space="preserve">
+        <source>Product</source>
+        <target>Produkt</target>
+      </trans-unit>
+      <trans-unit id="crawlers.honours" approved="yes" xml:space="preserve">
+        <source>Follows robots.txt</source>
+        <target>Hält sich an robots.txt</target>
+      </trans-unit>
+      <trans-unit id="crawlers.state" approved="yes" xml:space="preserve">
+        <source>State</source>
+        <target>Stand</target>
+      </trans-unit>
+      <trans-unit id="crawlers.source" approved="yes" xml:space="preserve">
+        <source>Why</source>
+        <target>Grund</target>
+      </trans-unit>
+      <trans-unit id="crawlers.yes" approved="yes" xml:space="preserve">
+        <source>yes</source>
+        <target>ja</target>
+      </trans-unit>
+      <trans-unit id="crawlers.no" approved="yes" xml:space="preserve">
+        <source>not for user fetches (provider statement)</source>
+        <target>nicht bei Abrufen auf Anfrage (Angabe des Anbieters)</target>
+      </trans-unit>
+      <trans-unit id="crawlers.robots" approved="yes" xml:space="preserve">
+        <source>Added to robots.txt</source>
+        <target>Ergänzung der robots.txt</target>
+      </trans-unit>
+      <trans-unit id="crawlers.nothing" approved="yes" xml:space="preserve">
+        <source>(nothing – no crawler is blocked)</source>
+        <target>(nichts – kein Crawler ist gesperrt)</target>
+      </trans-unit>
+      <trans-unit id="crawlers.how" approved="yes" xml:space="preserve">
+        <source>Change the rules in Site Management → Settings (site "%s", category Mignuti GEO → AI crawlers). TYPO3 12: settings.yaml, keys mignutiGeo.crawlersTraining / crawlersSearch / crawlersUser / crawlersOverrides.</source>
+        <target>Ändern Sie die Regeln unter Seitenverwaltung → Einstellungen (Site „%s“, Kategorie Mignuti GEO → KI-Crawler). TYPO3 12: settings.yaml, Schlüssel mignutiGeo.crawlersTraining / crawlersSearch / crawlersUser / crawlersOverrides.</target>
+      </trans-unit>
+      <trans-unit id="crawlers.listVersion" approved="yes" xml:space="preserve">
+        <source>Crawler list as of %s; it is updated with the extension.</source>
+        <target>Crawler-Liste Stand %s; sie wird mit der Extension aktualisiert.</target>
+      </trans-unit>
+      <trans-unit id="crawlers.robotsFile" approved="yes" xml:space="preserve">
+        <source>A robots.txt file in the public folder overrides these rules (the web server sends the file). Copy the block on the right into it.</source>
+        <target>Eine robots.txt-Datei im öffentlichen Ordner hat Vorrang (der Webserver liefert die Datei aus). Kopieren Sie den Block rechts hinein.</target>
+      </trans-unit>
+      <trans-unit id="purpose.training" approved="yes" xml:space="preserve">
+        <source>AI training</source>
+        <target>KI-Training</target>
+      </trans-unit>
+      <trans-unit id="purpose.search" approved="yes" xml:space="preserve">
+        <source>AI search</source>
+        <target>KI-Suche</target>
+      </trans-unit>
+      <trans-unit id="purpose.user" approved="yes" xml:space="preserve">
+        <source>Fetch on request</source>
+        <target>Abruf auf Anfrage</target>
+      </trans-unit>
+      <trans-unit id="purpose.training.help" approved="yes" xml:space="preserve">
+        <source>Collects content to train AI models. Blocking it does not affect normal search or AI search. Google-Extended also controls whether Gemini apps use the pages for answers.</source>
+        <target>Sammelt Inhalte, um KI-Modelle zu trainieren. Eine Sperre wirkt sich weder auf die normale Suche noch auf die KI-Suche aus. Google-Extended steuert zusätzlich, ob Gemini-Apps die Seiten für Antworten nutzen.</target>
+      </trans-unit>
+      <trans-unit id="purpose.search.help" approved="yes" xml:space="preserve">
+        <source>Builds the index of AI search engines (ChatGPT search, Claude, Perplexity). Pages are cited with a link to the site.</source>
+        <target>Baut den Index von KI-Suchmaschinen auf (ChatGPT-Suche, Claude, Perplexity). Seiten werden mit Link zur Website zitiert.</target>
+      </trans-unit>
+      <trans-unit id="purpose.user.help" approved="yes" xml:space="preserve">
+        <source>Fetches a page because a person asked the assistant right now.</source>
+        <target>Ruft eine Seite ab, weil jemand den Assistenten gerade danach gefragt hat.</target>
+      </trans-unit>
+      <trans-unit id="rule.allow" approved="yes" xml:space="preserve">
+        <source>allowed</source>
+        <target>erlaubt</target>
+      </trans-unit>
+      <trans-unit id="rule.block" approved="yes" xml:space="preserve">
+        <source>blocked</source>
+        <target>gesperrt</target>
+      </trans-unit>
+      <trans-unit id="crawler.allowed" approved="yes" xml:space="preserve">
+        <source>allowed</source>
+        <target>erlaubt</target>
+      </trans-unit>
+      <trans-unit id="crawler.blocked" approved="yes" xml:space="preserve">
+        <source>blocked</source>
+        <target>gesperrt</target>
+      </trans-unit>
+      <trans-unit id="crawler.source.purpose" approved="yes" xml:space="preserve">
+        <source>rule for its purpose</source>
+        <target>Regel für seinen Zweck</target>
+      </trans-unit>
+      <trans-unit id="crawler.source.override" approved="yes" xml:space="preserve">
+        <source>single rule</source>
+        <target>Einzelregel</target>
+      </trans-unit>
+      <trans-unit id="crawler.source.site" approved="yes" xml:space="preserve">
+        <source>robots.txt of the site configuration</source>
+        <target>robots.txt der Site-Konfiguration</target>
+      </trans-unit>
+      <trans-unit id="csv.uid" approved="yes" xml:space="preserve">
+        <source>uid</source>
+        <target>uid</target>
+      </trans-unit>
+      <trans-unit id="csv.language" approved="yes" xml:space="preserve">
+        <source>Language</source>
+        <target>Sprache</target>
+      </trans-unit>
+      <trans-unit id="csv.title" approved="yes" xml:space="preserve">
+        <source>Title</source>
+        <target>Titel</target>
+      </trans-unit>
+      <trans-unit id="csv.slug" approved="yes" xml:space="preserve">
+        <source>URL path</source>
+        <target>URL-Pfad</target>
+      </trans-unit>
+      <trans-unit id="csv.status" approved="yes" xml:space="preserve">
+        <source>Status</source>
+        <target>Status</target>
+      </trans-unit>
+      <trans-unit id="csv.score" approved="yes" xml:space="preserve">
+        <source>Points</source>
+        <target>Punkte</target>
+      </trans-unit>
+      <trans-unit id="csv.words" approved="yes" xml:space="preserve">
+        <source>Words</source>
+        <target>Wörter</target>
+      </trans-unit>
+      <trans-unit id="csv.visits" approved="yes" xml:space="preserve">
+        <source>AI crawler visits (30 days)</source>
+        <target>KI-Crawler-Besuche (30 Tage)</target>
+      </trans-unit>
+      <trans-unit id="csv.issues" approved="yes" xml:space="preserve">
+        <source>Open points</source>
+        <target>Offene Punkte</target>
+      </trans-unit>
+      <trans-unit id="csv.analyzed" approved="yes" xml:space="preserve">
+        <source>Checked</source>
+        <target>Geprüft</target>
+      </trans-unit>
+      <trans-unit id="brand.summary" approved="yes" xml:space="preserve">
+        <source>Quick start &amp; help</source>
+        <target>Schnellstart &amp; Hilfe</target>
+      </trans-unit>
+      <trans-unit id="brand.docs" approved="yes" xml:space="preserve">
+        <source>Help &amp; documentation</source>
+        <target>Hilfe &amp; Dokumentation</target>
+      </trans-unit>
+      <trans-unit id="brand.support" approved="yes" xml:space="preserve">
+        <source>Contact support</source>
+        <target>Support kontaktieren</target>
+      </trans-unit>
+      <trans-unit id="brand.newtab" approved="yes" xml:space="preserve">
+        <source>(opens in a new tab)</source>
+        <target>(öffnet in neuem Tab)</target>
+      </trans-unit>
+      <trans-unit id="brand.by" approved="yes" xml:space="preserve">
+        <source>a product of</source>
+        <target>ein Produkt von</target>
+      </trans-unit>
+      <trans-unit id="brand.helpcontact" approved="yes" xml:space="preserve">
+        <source>Help &amp; contact</source>
+        <target>Hilfe &amp; Kontakt</target>
+      </trans-unit>
+      <trans-unit id="brand.step1" approved="yes" xml:space="preserve">
+        <source>Decide in the “Crawlers” tab which AI crawlers may use your content.</source>
+        <target>Legen Sie im Reiter „Crawler“ fest, welche KI-Crawler Ihre Inhalte nutzen dürfen.</target>
+      </trans-unit>
+      <trans-unit id="brand.step2" approved="yes" xml:space="preserve">
+        <source>llms.txt and the Markdown versions are created automatically – the “Overview” tab shows their status.</source>
+        <target>llms.txt und die Markdown-Fassungen entstehen automatisch – den Stand zeigt der Reiter „Übersicht“.</target>
+      </trans-unit>
+      <trans-unit id="brand.step3" approved="yes" xml:space="preserve">
+        <source>Improve pages with a low score – the “AI visibility” tab in the page properties shows what is missing.</source>
+        <target>Verbessern Sie Seiten mit niedriger Punktzahl – der Reiter „KI-Sichtbarkeit“ in den Seiteneigenschaften zeigt, was fehlt.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

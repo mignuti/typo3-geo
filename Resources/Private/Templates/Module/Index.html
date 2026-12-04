@@ -1,0 +1,275 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true">
+<f:layout name="Module" />
+<f:section name="Content">
+<div class="mgeo-module">
+    <h1>{l.module_title}</h1>
+    <p>{l.module_intro}</p>
+    <f:if condition="{id} == 0">
+        <f:then>
+            <div class="callout callout-info"><div class="callout-body">{l.module_selectPage}</div></div>
+        </f:then>
+        <f:else if="!{hasSite}">
+            <div class="callout callout-warning"><div class="callout-body">{l.module_noSite}</div></div>
+        </f:else>
+        <f:else>
+            <nav aria-label="{l.module_title}">
+                <ul class="mgeo-tabs">
+                    <f:for each="{tabs}" as="t">
+                        <li><a href="{t.url}" {f:if(condition: t.current, then: 'aria-current="page"')}>{t.label}</a></li>
+                    </f:for>
+                </ul>
+            </nav>
+            <f:switch expression="{tab}">
+                <f:case value="pages"><f:if condition="{proLight}"><f:then><f:render section="Pages" arguments="{_all}" /></f:then><f:else><p class="mig-pro-locked" data-mig-pro-locked="light">{proLocked} <a href="#mig-license">{lic.l.title}</a></p></f:else></f:if></f:case>
+                <f:case value="crawlers"><f:render section="Crawlers" arguments="{_all}" /></f:case>
+                <f:defaultCase><f:render section="Overview" arguments="{_all}" /></f:defaultCase>
+            </f:switch>
+        </f:else>
+    </f:if>
+<f:render partial="License" arguments="{lic: lic, moduleUrl: moduleUrl, id: id}" />
+<f:comment>mig-brand:start (tools/brand/sync-typo3.mjs)</f:comment>
+<details class="card mt-4 mb-3" id="mig-brand-card" open>
+    <summary class="card-header"><strong>{brand.l.summary}</strong></summary>
+    <div class="card-body">
+        <ol class="mb-2"><f:for each="{brand.steps}" as="step"><li>{step}</li></f:for></ol>
+        <p class="mb-0 d-flex flex-wrap gap-2"><a class="btn btn-default btn-sm" href="{brand.docs}" target="_blank" rel="noopener">{brand.l.docs}<span class="visually-hidden"> {brand.l.newtab}</span></a> <a class="btn btn-default btn-sm" href="{brand.contact}" target="_blank" rel="noopener">{brand.l.support}<span class="visually-hidden"> {brand.l.newtab}</span></a></p>
+    </div>
+</details>
+<footer class="mt-4 pt-3 border-top small text-body-secondary" id="mig-brand-footer"><img src="{f:uri.resource(path: 'Images/mignuti-media.png', extensionName: 'MignutiGeo')}" width="19" height="16" alt="" class="align-middle me-1"> {brand.name} {brand.version} · {brand.l.by} <a href="{brand.home}" target="_blank" rel="noopener">Mignuti Media<span class="visually-hidden"> {brand.l.newtab}</span></a> · <a href="{brand.docs}" target="_blank" rel="noopener">{brand.l.helpcontact}<span class="visually-hidden"> {brand.l.newtab}</span></a></footer>
+<f:comment>mig-brand:end</f:comment>
+</div>
+</f:section>
+
+<f:section name="Overview">
+    <div class="mgeo-grid">
+        <section class="mgeo-panel" aria-labelledby="mgeo-h-access">
+            <h2 id="mgeo-h-access">{l.overview_access}</h2>
+            <p><span class="mgeo-badge mgeo-badge--{search.status}"><span aria-hidden="true">{search.icon}</span> {search.text}</span></p>
+            <p class="mgeo-small"><f:format.printf arguments="{0: blockedCount}">{l.overview_blockedRules}</f:format.printf></p>
+            <p class="mgeo-small">
+                <f:if condition="{robotsRoute}"><f:then>{l.overview_robotsRoute}</f:then><f:else>{l.overview_robotsNone}</f:else></f:if>
+            </p>
+            <f:if condition="{robotsFile}"><div class="callout callout-warning"><div class="callout-body">{l.overview_robotsFile}<f:if condition="{robotsFileMissing}"> <f:format.printf arguments="{0: robotsFileMissing}">{l.overview_robotsFileMissing}</f:format.printf></f:if></div></div></f:if>
+            <f:if condition="{robotsFileCovered}"><p class="mgeo-small">{l.overview_robotsFileCovered}</p></f:if>
+        </section>
+        <section class="mgeo-panel" aria-labelledby="mgeo-h-files">
+            <h2 id="mgeo-h-files">{l.overview_files}</h2>
+            <table class="table table-sm">
+                <tbody>
+                    <tr><th scope="row">{l.overview_llms}</th><td>{f:if(condition: llmsEnabled, then: l.overview_on, else: l.overview_off)}</td></tr>
+                    <tr><th scope="row">{l.overview_llmsFull}</th><td>{f:if(condition: llmsFullEnabled, then: l.overview_on, else: l.overview_off)}</td></tr>
+                    <tr><th scope="row">{l.overview_markdown}</th><td>{f:if(condition: markdownEnabled, then: l.overview_on, else: l.overview_off)}</td></tr>
+                    <tr><th scope="row">{l.overview_schema}</th><td>{f:if(condition: schemaEnabled, then: l.overview_on, else: l.overview_off)}</td></tr>
+                    <tr><th scope="row">{l.overview_stats}</th><td>{f:if(condition: statsEnabled, then: l.overview_on, else: l.overview_off)}</td></tr>
+                </tbody>
+            </table>
+            <f:if condition="{llmsEnabled}">
+                <ul class="mgeo-small">
+                    <f:for each="{languages}" as="lang">
+                        <li>{lang.title}: <a href="{lang.llms}" target="_blank" rel="noopener">llms.txt</a><f:if condition="{llmsFullEnabled}"> · <a href="{lang.full}" target="_blank" rel="noopener">llms-full.txt</a></f:if><f:if condition="{markdownEnabled}"> · <a href="{lang.home}" target="_blank" rel="noopener">{l.overview_markdownHome}</a></f:if></li>
+                    </f:for>
+                </ul>
+            </f:if>
+            <f:if condition="{llmsFile}"><div class="callout callout-warning"><div class="callout-body">{l.overview_llmsFile}</div></div></f:if>
+            <p class="mgeo-small">{l.overview_llmsHonest}</p>
+            <p class="mgeo-small"><f:format.printf arguments="{0: siteIdentifier}">{l.overview_change}</f:format.printf></p>
+        </section>
+    </div>
+
+    <section class="mgeo-panel mt-3" aria-labelledby="mgeo-h-visits">
+        <h2 id="mgeo-h-visits"><f:format.printf arguments="{0: days}">{l.overview_visits}</f:format.printf></h2>
+        <f:if condition="{proStats}"><f:then>
+        <f:if condition="{bots}">
+            <f:then>
+                <table class="table table-striped table-sm">
+                    <thead><tr><th scope="col">{l.overview_crawler}</th><th scope="col">{l.overview_vendor}</th><th scope="col">{l.overview_purpose}</th><th scope="col" class="mgeo-num">{l.overview_hits}</th><th scope="col"><span class="visually-hidden">{l.overview_hits}</span></th><th scope="col">{l.overview_lastSeen}</th></tr></thead>
+                    <tbody>
+                        <f:for each="{bots}" as="b">
+                            <tr data-bot="{b.name}"><td>{b.name}</td><td>{b.vendor}</td><td>{b.purpose}</td><td class="mgeo-num">{b.hits}</td><td><meter class="mgeo-meter" min="0" max="{b.max}" value="{b.hits}" aria-hidden="true"></meter></td><td>{b.lastDate}</td></tr>
+                        </f:for>
+                    </tbody>
+                </table>
+            </f:then>
+            <f:else><p>{l.overview_noVisits}</p></f:else>
+        </f:if>
+        <div class="mgeo-grid">
+            <div>
+                <h3 class="h6">{l.overview_assistants}</h3>
+                <f:if condition="{refs}">
+                    <f:then>
+                        <table class="table table-sm">
+                            <thead><tr><th scope="col">{l.overview_assistant}</th><th scope="col" class="mgeo-num">{l.overview_hits}</th></tr></thead>
+                            <tbody><f:for each="{refs}" as="r"><tr data-ref="{r.name}"><td>{r.name}</td><td class="mgeo-num">{r.hits}</td></tr></f:for></tbody>
+                        </table>
+                    </f:then>
+                    <f:else><p class="mgeo-small">{l.overview_noAssistants}</p></f:else>
+                </f:if>
+            </div>
+            <div>
+                <h3 class="h6">{l.overview_topPages}</h3>
+                <f:if condition="{topBot}">
+                    <table class="table table-sm">
+                        <thead><tr><th scope="col">{l.overview_path}</th><th scope="col" class="mgeo-num">{l.overview_hits}</th></tr></thead>
+                        <tbody><f:for each="{topBot}" as="p"><tr><td>{p.path}</td><td class="mgeo-num">{p.hits}</td></tr></f:for></tbody>
+                    </table>
+                </f:if>
+            </div>
+        </div>
+        <p class="mgeo-small"><f:format.printf arguments="{0: retention}">{l.overview_privacy}</f:format.printf></p>
+        </f:then><f:else><p class="mig-pro-locked" data-mig-pro-locked="stats">{proLocked} <a href="#mig-license">{lic.l.title}</a></p></f:else></f:if>
+    </section>
+</f:section>
+
+<f:section name="Crawlers">
+    <p>{l.crawlers_intro}</p>
+    <f:if condition="{robotsFile}"><div class="callout callout-warning"><div class="callout-body">{l.crawlers_robotsFile}</div></div></f:if>
+    <f:if condition="{robotsFileCovered}"><div class="callout callout-info"><div class="callout-body">{l.overview_robotsFileCovered}</div></div></f:if>
+    <div class="mgeo-grid">
+        <section class="mgeo-panel" aria-labelledby="mgeo-h-purposes">
+            <h2 id="mgeo-h-purposes">{l.crawlers_purposes}</h2>
+            <dl>
+                <f:for each="{purposes}" as="p">
+                    <dt>{p.label}: <span class="mgeo-tag mgeo-tag--{f:if(condition: p.blocked, then: 'blocked', else: 'allowed')}">{p.rule}</span></dt>
+                    <dd class="mgeo-small">{p.help}</dd>
+                </f:for>
+            </dl>
+            <p class="mgeo-small"><f:format.printf arguments="{0: siteIdentifier}">{l.crawlers_how}</f:format.printf></p>
+        </section>
+        <section class="mgeo-panel" aria-labelledby="mgeo-h-robots">
+            <h2 id="mgeo-h-robots">{l.crawlers_robots}</h2>
+            <pre class="mgeo-pre">{robotsBlock}</pre>
+        </section>
+    </div>
+    <table class="table table-striped table-sm mt-3">
+        <caption><f:format.printf arguments="{0: listVersion}">{l.crawlers_listVersion}</f:format.printf></caption>
+        <thead><tr><th scope="col">{l.crawlers_token}</th><th scope="col">{l.overview_vendor}</th><th scope="col">{l.crawlers_product}</th><th scope="col">{l.overview_purpose}</th><th scope="col">{l.crawlers_honours}</th><th scope="col">{l.crawlers_state}</th><th scope="col">{l.crawlers_source}</th></tr></thead>
+        <tbody>
+            <f:for each="{crawlers}" as="c">
+                <tr data-token="{c.token}" data-blocked="{f:if(condition: c.blocked, then: '1', else: '0')}">
+                    <td class="mgeo-mono">{c.token}</td><td>{c.vendor}</td><td>{c.product}</td><td>{c.purpose}</td>
+                    <td>{f:if(condition: c.robots, then: l.crawlers_yes, else: l.crawlers_no)}</td>
+                    <td><span class="mgeo-tag mgeo-tag--{f:if(condition: c.blocked, then: 'blocked', else: 'allowed')}">{c.state}</span></td>
+                    <td class="mgeo-small">{c.source}</td>
+                </tr>
+            </f:for>
+        </tbody>
+    </table>
+</f:section>
+
+<f:section name="Pages">
+    <f:if condition="{hasDone}">
+        <div class="callout callout-success" role="status"><div class="callout-body">
+            <f:format.printf arguments="{0: done}">{l.module_done}</f:format.printf>
+            <f:if condition="{left} > 0">
+                <form method="post" action="{moduleUrl}" class="d-inline">
+                    <input type="hidden" name="id" value="{id}">
+                    <input type="hidden" name="tab" value="pages">
+                    <input type="hidden" name="action" value="{lastMode}">
+                    <input type="hidden" name="since" value="{since}">
+                    <input type="hidden" name="doneBefore" value="{done}">
+                    <input type="hidden" name="formToken" value="{tokenAnalyze}">
+                    <button type="submit" class="btn btn-default btn-sm"><f:format.printf arguments="{0: left}">{l.module_continue}</f:format.printf></button>
+                </form>
+            </f:if>
+        </div></div>
+    </f:if>
+    <div class="mgeo-cards">
+        <f:for each="{cards}" as="card">
+            <div class="mgeo-card">
+                <span class="mgeo-badge mgeo-badge--{card.status}"><span aria-hidden="true">{card.icon}</span> {card.label}</span>
+                <strong>{card.count}</strong>
+            </div>
+        </f:for>
+    </div>
+    <form method="get" action="{moduleUrl}" class="mgeo-filter">
+        <f:for each="{moduleParams}" as="p"><input type="hidden" name="{p.name}" value="{p.value}"></f:for>
+        <input type="hidden" name="id" value="{id}">
+        <input type="hidden" name="tab" value="pages">
+        <div class="form-group">
+            <label for="mgeo-status" class="form-label">{l.module_status}</label>
+            <select id="mgeo-status" name="status" class="form-select">
+                <option value="">{l.module_all}</option>
+                <f:for each="{statusOptions}" as="o"><option value="{o.value}" {f:if(condition: o.selected, then: 'selected')}>{o.label}</option></f:for>
+            </select>
+        </div>
+        <div class="form-group">
+            <label for="mgeo-q" class="form-label">{l.module_search}</label>
+            <input id="mgeo-q" type="search" name="q" value="{filter.q}" class="form-control">
+        </div>
+        <div class="form-group"><button type="submit" class="btn btn-default">{l.module_apply}</button></div>
+    </form>
+    <div class="mgeo-filter">
+        <form method="post" action="{moduleUrl}">
+            <input type="hidden" name="id" value="{id}"><input type="hidden" name="action" value="stale"><input type="hidden" name="formToken" value="{tokenAnalyze}">
+            <button type="submit" class="btn btn-default"><f:format.printf arguments="{0: pending}">{l.module_analyzeStale}</f:format.printf></button>
+        </form>
+        <form method="post" action="{moduleUrl}">
+            <input type="hidden" name="id" value="{id}"><input type="hidden" name="action" value="all"><input type="hidden" name="formToken" value="{tokenAnalyze}">
+            <button type="submit" class="btn btn-default">{l.module_analyzeAll}</button>
+        </form>
+        <form method="post" action="{moduleUrl}">
+            <input type="hidden" name="id" value="{id}"><input type="hidden" name="action" value="export"><input type="hidden" name="formToken" value="{tokenExport}">
+            <input type="hidden" name="status" value="{filter.status}"><input type="hidden" name="q" value="{filter.q}">
+            <button type="submit" class="btn btn-default">{l.module_export}</button>
+        </form>
+    </div>
+    <f:if condition="{truncated}"><p class="mgeo-small">{l.module_truncated}</p></f:if>
+    <f:if condition="{rows}">
+        <f:then>
+            <table class="table table-striped mgeo-table">
+                <thead><tr><th scope="col">{l.module_page}</th><th scope="col">{l.module_status}</th><th scope="col" class="mgeo-num">{l.module_score}</th><th scope="col" class="mgeo-num">{l.module_words}</th><th scope="col" class="mgeo-num">{l.module_visits}</th><th scope="col">{l.module_issues}</th><th scope="col">{l.module_analyzed}</th><th scope="col"><span class="visually-hidden">{l.module_edit}</span></th></tr></thead>
+                <tbody>
+                    <f:for each="{rows}" as="r">
+                        <tr data-uid="{r.uid}" data-status="{r.status}">
+                            <td><strong>{r.title}</strong> <span class="mgeo-small">[{r.uid}]</span><br>
+                                <span class="mgeo-small">{r.slug}<f:if condition="{r.language} > 0"> · {r.languageTitle}</f:if><f:if condition="{r.hidden}"> · {l.module_hidden}</f:if><f:if condition="{r.noIndex}"> · {l.module_noindex}</f:if><f:if condition="{r.excluded}"> · {l.module_excluded}</f:if><f:if condition="{r.article}"> · {l.module_article}</f:if></span></td>
+                            <td><span class="mgeo-badge mgeo-badge--{r.status}"><span aria-hidden="true">{r.icon}</span> {r.statusLabel}</span><f:if condition="{r.stale}"><br><span class="mgeo-small">{l.module_stale}</span></f:if></td>
+                            <td class="mgeo-num">{r.score}</td>
+                            <td class="mgeo-num">{r.words}</td>
+                            <td class="mgeo-num">{r.visits}</td>
+                            <td><ul class="mgeo-issues"><f:for each="{r.issues}" as="i"><li><span class="mgeo-icon mgeo-icon--{i.status}" aria-hidden="true">{i.icon}</span><span><span class="visually-hidden">{i.statusLabel}: </span>{i.text}</span></li></f:for></ul>
+                                <f:if condition="{r.moreIssues} > 0"><span class="mgeo-small"><f:format.printf arguments="{0: r.moreIssues}">{l.module_more}</f:format.printf></span></f:if></td>
+                            <td class="mgeo-small">{r.analyzed}</td>
+                            <td><a class="btn btn-default btn-sm" href="{r.editUrl}">{l.module_edit}<span class="visually-hidden">: {r.title}</span></a></td>
+                        </tr>
+                    </f:for>
+                </tbody>
+            </table>
+        </f:then>
+        <f:else><p>{l.module_empty}</p></f:else>
+    </f:if>
+    <f:if condition="{recordTotal} > 0">
+        <section class="mt-4" aria-labelledby="mgeo-records-h">
+            <h2 id="mgeo-records-h">{l.module_records}</h2>
+            <p class="mgeo-small">{l.module_recordsIntro}</p>
+            <f:if condition="{recordGroups}">
+                <f:then>
+                    <f:for each="{recordGroups}" as="g">
+                        <h3>{g.label} <span class="mgeo-small">({g.count})</span></h3>
+                        <table class="table table-striped mgeo-table">
+                            <thead><tr><th scope="col">{l.module_page}</th><th scope="col">{l.module_status}</th><th scope="col" class="mgeo-num">{l.module_score}</th><th scope="col" class="mgeo-num">{l.module_words}</th><th scope="col" class="mgeo-num">{l.module_visits}</th><th scope="col">{l.module_issues}</th><th scope="col">{l.module_analyzed}</th></tr></thead>
+                            <tbody>
+                                <f:for each="{g.rows}" as="r">
+                                    <tr data-status="{r.status}">
+                                        <td><strong>{r.title}</strong><br>
+                                            <a class="mgeo-small" href="{r.url}" target="_blank" rel="noopener">{r.slug}<span class="visually-hidden"> ({l.module_newtab})</span></a><span class="mgeo-small"><f:if condition="{r.language} > 0"> · {r.languageTitle}</f:if><f:if condition="{r.noIndex}"> · {l.module_noindex}</f:if></span>
+                                            <f:if condition="{r.editUrl}"> · <a class="mgeo-small" href="{r.editUrl}">{l.module_editRecord}</a></f:if></td>
+                                        <td><span class="mgeo-badge mgeo-badge--{r.status}"><span aria-hidden="true">{r.icon}</span> {r.statusLabel}</span><f:if condition="{r.stale}"><br><span class="mgeo-small">{l.module_stale}</span></f:if></td>
+                                        <td class="mgeo-num">{r.score}</td>
+                                        <td class="mgeo-num">{r.words}</td>
+                                        <td class="mgeo-num">{r.visits}</td>
+                                        <td><ul class="mgeo-issues"><f:for each="{r.issues}" as="i"><li><span class="mgeo-icon mgeo-icon--{i.status}" aria-hidden="true">{i.icon}</span><span><span class="visually-hidden">{i.statusLabel}: </span>{i.text}</span></li></f:for></ul>
+                                            <f:if condition="{r.moreIssues} > 0"><span class="mgeo-small"><f:format.printf arguments="{0: r.moreIssues}">{l.module_more}</f:format.printf></span></f:if></td>
+                                        <td class="mgeo-small">{r.analyzed}</td>
+                                    </tr>
+                                </f:for>
+                            </tbody>
+                        </table>
+                    </f:for>
+                </f:then>
+                <f:else><p>{l.module_recordsEmpty}</p></f:else>
+            </f:if>
+        </section>
+    </f:if>
+</f:section>
+</html>
