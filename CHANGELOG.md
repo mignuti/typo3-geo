@@ -1,5 +1,10 @@
 # Changelog – mignuti_geo
 
+## 1.2.1 – 2026-12-06
+
+- Licence card: keys without expiry date (unlimited licences) show „Pro active – without expiry date“ instead of an empty date.
+- LICENSE contains the full text of the GNU GPL v2 (was a short notice with a link).
+
 ## 1.2.0 – 2026-12-04
 
 Free and Pro (WORD-167, epic WORD-166). One licence key „Mignuti SEO + GEO Pro“ for Mignuti GEO and Mignuti SEO,
